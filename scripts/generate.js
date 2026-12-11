@@ -110,6 +110,9 @@ function parseZipFiles() {
     const version = (teamData && teamData.version) ? teamData.version : '1.0.0';
     const description = (teamData && teamData.description) ? teamData.description : '';
     const team = (teamData && teamData.team) ? teamData.team : (name || 'Unassigned');
+    // coco-ww 新版导出窗口填的队伍配置(场景/号位/样本/共效/武器), 原样带进索引; 旧包没有
+    const details = (teamData && teamData.details && typeof teamData.details === 'object' && !Array.isArray(teamData.details))
+      ? teamData.details : undefined;
 
     const members = team
       .split(/[,，/]/)
@@ -128,6 +131,7 @@ function parseZipFiles() {
       author,
       version,
       description,
+      details,
       team,
       members,
       size: stats.size,
@@ -930,7 +934,8 @@ function main() {
         size: c.size,
         sizeFormatted: c.sizeFormatted,
         timestamp: c.timestamp,
-        modifiedAt: c.modifiedAt
+        modifiedAt: c.modifiedAt,
+        ...(c.details ? { details: c.details } : {})
       }))
     };
 
