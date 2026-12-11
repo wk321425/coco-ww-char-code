@@ -23,10 +23,45 @@
         "Iuno",
         "Shorekeeper"
       ],
-      "size": 60649,
-      "sizeFormatted": "59.23 KB",
-      "timestamp": 1788385431,
-      "modifiedAt": "2026-09-02T21:43:51.000Z"
+      "size": 60850,
+      "sizeFormatted": "59.42 KB",
+      "timestamp": 1796975538,
+      "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix",
+          "tower"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "ShoreKeeper",
+            "chain": 1,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 275
+          },
+          {
+            "char": "Iuno",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 128
+          },
+          {
+            "char": "Augusta",
+            "chain": 2,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 125
+          }
+        ],
+        "notes": "日月守2旋1升轮椅轴\n实机已跑通 复现难度视boss而定 宝箱开很稳定 但是遇见粪怪 基本上只能打3R 角色机制导致自动战斗无法稳定实现4R \nTips：对于奥古斯塔的流程增加了保底机制。如果在奥古斯塔的流程中被肘，可以点按鼠标右键激活保底机制，代码将不在走固定流程而是尽快打满能量EEER2离场。也可以在此期间自行手动释放技能普攻等，但是后果就是后续的奥古斯塔的轴大概率会乱，所以选什么怪开请自行斟酌。\n备注：仅供参考 月最好135左右"
+      }
     },
     {
       "filename": "Augusta_Iuno_Shorekeeper_楽山_2.0.0.zip",
@@ -42,10 +77,45 @@
         "Iuno",
         "Shorekeeper"
       ],
-      "size": 54305,
-      "sizeFormatted": "53.03 KB",
-      "timestamp": 1792372592,
-      "modifiedAt": "2026-10-19T01:16:32.000Z"
+      "size": 54501,
+      "sizeFormatted": "53.22 KB",
+      "timestamp": 1796975538,
+      "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix",
+          "tower"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "Augusta",
+            "chain": 2,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 125
+          },
+          {
+            "char": "Iuno",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 128
+          },
+          {
+            "char": "ShoreKeeper",
+            "chain": 2,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 275
+          }
+        ],
+        "notes": "日月守2旋2升进阶轴 \n实机已跑通 复现难度视boss而定 尽量不要打总是飞天的boss 如果最后一轮时间不够 可以自己手动提前长按R2打R2伤害即可 \ntips：奥古斯塔开局前需要等待4S 等待一柄剑\n建议在2K/1K分辨率下运行，关闭游戏内插帧开关 开启120帧开关 确保游戏帧数够高且稳定 可以开启N卡插帧 确保网络环境良好稳定\n备注：仅供参考 月最好135左右"
+      }
     }
   ]
 }

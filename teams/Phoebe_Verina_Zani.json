@@ -23,10 +23,45 @@
         "Verina",
         "Zani"
       ],
-      "size": 65030,
-      "sizeFormatted": "63.51 KB",
-      "timestamp": 1793674575,
-      "modifiedAt": "2026-11-03T02:56:15.000Z"
+      "size": 65216,
+      "sizeFormatted": "63.69 KB",
+      "timestamp": 1796975538,
+      "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix",
+          "tower"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "Zani",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 115
+          },
+          {
+            "char": "Phoebe",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 130
+          },
+          {
+            "char": "Verina",
+            "chain": 2,
+            "weapon": "other",
+            "weapon_name": "奇幻变奏",
+            "refine": 1,
+            "er": 260
+          }
+        ],
+        "notes": "赞菲维轮椅轴 \n实机已跑通，建议走地BOSS开 赞妮对空能力太差 维里奈理论上2链以下也可以使用 但是可能打不到4R fix：修改了在新版本下代码错误的问题\nv1.0.2 优化:\n· 修复赞妮开了大招被误判没开、反复按 R/E/重击补救\n· 修复 R2 按不出来, R2 后的 E 不再连按到底\n· 第三套终夜最多等 4 秒, 不亮就直接 R2"
+      }
     }
   ]
 }

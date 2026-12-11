@@ -23,10 +23,45 @@
         "Ciaccona",
         "Youhu"
       ],
-      "size": 31916,
-      "sizeFormatted": "31.17 KB",
-      "timestamp": 1793188855,
-      "modifiedAt": "2026-10-28T12:00:55.000Z"
+      "size": 32115,
+      "sizeFormatted": "31.36 KB",
+      "timestamp": 1796975538,
+      "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix",
+          "tower"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "Cartethyia",
+            "chain": 3,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 130
+          },
+          {
+            "char": "Ciaccona",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 150
+          },
+          {
+            "char": "Youhu",
+            "chain": 6,
+            "weapon": "any",
+            "weapon_name": "",
+            "refine": null,
+            "er": null
+          }
+        ],
+        "notes": "卡夏5R10下轴（2链卡限定）\n实机已跑通，复现难度较高，主要问题在于启动轮次需要稳定，建议宝箱开，或者开局攻击欲望不高的BOSS开，本轴全场容错在2S 但如果中间打的很差 应该也有4R\n备注：釉瑚不上场"
+      }
     }
   ]
 }

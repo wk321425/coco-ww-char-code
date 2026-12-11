@@ -23,10 +23,45 @@
         "Lily",
         "Suoming"
       ],
-      "size": 62446,
-      "sizeFormatted": "60.98 KB",
-      "timestamp": 1795109175,
-      "modifiedAt": "2026-11-19T17:26:15.000Z"
+      "size": 62640,
+      "sizeFormatted": "61.17 KB",
+      "timestamp": 1796975538,
+      "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix",
+          "tower"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "Hsin",
+            "chain": 6,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 125
+          },
+          {
+            "char": "Suoming",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 130
+          },
+          {
+            "char": "Lily",
+            "chain": 0,
+            "weapon": "any",
+            "weapon_name": "",
+            "refine": null,
+            "er": 260
+          }
+        ],
+        "notes": "心锁梨5R2\n实机未跑通，主要是做不到不转火，理论上操作是没问题的，但是容错只有2S 太少了 只有不转火或者转火1次的情况下有可能跑通，也有可能代码有问题，但是我目前环境没办法测试了\n备注：4星共效枪"
+      }
     },
     {
       "filename": "Hsin_Lily_Suoming_楽山_轮椅_1.0.3.zip",
@@ -42,10 +77,45 @@
         "Lily",
         "Suoming"
       ],
-      "size": 49629,
-      "sizeFormatted": "48.47 KB",
-      "timestamp": 1795244549,
-      "modifiedAt": "2026-11-21T07:02:29.000Z"
+      "size": 49820,
+      "sizeFormatted": "48.65 KB",
+      "timestamp": 1796975538,
+      "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix",
+          "tower"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "Lily",
+            "chain": 0,
+            "weapon": "any",
+            "weapon_name": "",
+            "refine": null,
+            "er": 260
+          },
+          {
+            "char": "Suoming",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 130
+          },
+          {
+            "char": "Hsin",
+            "chain": 6,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 125
+          }
+        ],
+        "notes": "心锁莉轮椅轴\n容错率高，没什么好说的，基础队伍 比较稳定\n\n1.0.3 更新：\n· 莉莉、锁瞑放完 Q 马上接下一招（修 1080p 下莉莉终章后 R 偶尔晚 1 秒）\n\n1.0.2 更新：\n· 兼容原版 OKWW（修原版里心 R1 后不切锁暝）\n· 心插段改回 2A+E，应世心没满就多补一下 A 再 E\n· 循环轴心闪避改成 W+A 斜前闪\n· 莉莉 R 好了直接放，不等图标亮"
+      }
     }
   ]
 }

@@ -23,10 +23,45 @@
         "Carlotta",
         "Zhezhi"
       ],
-      "size": 43310,
-      "sizeFormatted": "42.29 KB",
-      "timestamp": 1788692734,
-      "modifiedAt": "2026-09-06T11:05:34.000Z"
+      "size": 43505,
+      "sizeFormatted": "42.49 KB",
+      "timestamp": 1796975538,
+      "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix",
+          "tower"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "Carlotta",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 120
+          },
+          {
+            "char": "Zhezhi",
+            "chain": 0,
+            "weapon": "any",
+            "weapon_name": "",
+            "refine": null,
+            "er": 132
+          },
+          {
+            "char": "Douling",
+            "chain": 0,
+            "weapon": "any",
+            "weapon_name": "",
+            "refine": null,
+            "er": 200
+          }
+        ],
+        "notes": "柯折卜轮椅轴\n实机已跑通 复现难度低 本身该队伍就比较轮椅 但是在面对一些粪怪时 卜灵和折枝还是容易被肘 已做出相应的保底措施 也可以自己加入闪避 柯莱塔大招期间可以自主调整走位和闪避 不影响流程\n备注：卜灵为模板角色"
+      }
     }
   ]
 }

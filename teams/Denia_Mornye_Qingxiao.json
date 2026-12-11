@@ -42,10 +42,45 @@
         "Mornye",
         "Qingxiao"
       ],
-      "size": 65650,
-      "sizeFormatted": "64.11 KB",
-      "timestamp": 1787352088,
-      "modifiedAt": "2026-08-21T22:41:28.000Z"
+      "size": 65824,
+      "sizeFormatted": "64.28 KB",
+      "timestamp": 1796975538,
+      "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix",
+          "tower"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "Qingxiao",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": null
+          },
+          {
+            "char": "Denia",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": null
+          },
+          {
+            "char": "Mornye",
+            "chain": 0,
+            "weapon": "other",
+            "weapon_name": "异响",
+            "refine": 5,
+            "er": null
+          }
+        ],
+        "notes": "清达莫轮切轮椅轴\n实机已跑通 样本为01清01达00莫（精5异响）1号位清2号位达3号位莫\n高金队伍可能会损失伤害\n实机加了诸多保底机制 复现率高 \n但是依旧有被肘 或者莫宁E技能空了以后 轴长拉长 或者处决不及时损失伤害的情况，属于不可抗力\n目前此版本跑通无压力 依旧有改善空间，等待后续优化"
+      }
     },
     {
       "filename": "Denia_Mornye_Qingxiao_楽山_1.0.2.zip",
@@ -61,10 +96,45 @@
         "Mornye",
         "Qingxiao"
       ],
-      "size": 79496,
-      "sizeFormatted": "77.63 KB",
-      "timestamp": 1788807192,
-      "modifiedAt": "2026-09-07T18:53:12.000Z"
+      "size": 79673,
+      "sizeFormatted": "77.81 KB",
+      "timestamp": 1796975538,
+      "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix",
+          "tower"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "Qingxiao",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 130
+          },
+          {
+            "char": "Denia",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 135
+          },
+          {
+            "char": "Mornye",
+            "chain": 1,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 270
+          }
+        ],
+        "notes": "清达莫5R5Z轴\n环境参考：2K分辨率下N卡4X插帧稳定在240帧，ping值在130左右\n  实机已跑通，R2宝箱开，目前一次转火可以跑通，二次转火没有测试，成功情况未知。流程并不十分完美，但是尚可接受，主要为清霄R的CD未转好，暂时不知道如何解决。\n  轴未设置保底，被肘即重开\n  演示视频可以去B站搜本人昵称，用作参考"
+      }
     }
   ]
 }

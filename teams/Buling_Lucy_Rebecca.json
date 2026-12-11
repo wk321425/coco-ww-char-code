@@ -23,10 +23,45 @@
         "Lucy",
         "Rebecca"
       ],
-      "size": 54035,
-      "sizeFormatted": "52.77 KB",
-      "timestamp": 1789440483,
-      "modifiedAt": "2026-09-15T02:48:03.000Z"
+      "size": 54235,
+      "sizeFormatted": "52.96 KB",
+      "timestamp": 1796975538,
+      "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix",
+          "tower"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "Lucy",
+            "chain": 4,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 120
+          },
+          {
+            "char": "Rebecca",
+            "chain": 0,
+            "weapon": "any",
+            "weapon_name": "",
+            "refine": null,
+            "er": 132
+          },
+          {
+            "char": "Douling",
+            "chain": 6,
+            "weapon": "other",
+            "weapon_name": "奇幻",
+            "refine": 1,
+            "er": 190
+          }
+        ],
+        "notes": "露丽卜轮椅轴\n实机已跑通，复现难度视boss而定，一般来说问题不大。不清楚2链一下露西大招对于选择项有什么影响，如果有问题可以联系我。\n由于卜灵稳定性不高，容易爆轴\nTips：露西和丽贝卡大招需要视野里有怪物，如果怪物飞天需要手动调整下视角"
+      }
     }
   ]
 }

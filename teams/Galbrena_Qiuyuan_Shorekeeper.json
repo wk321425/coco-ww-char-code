@@ -23,10 +23,45 @@
         "Qiuyuan",
         "Shorekeeper"
       ],
-      "size": 39447,
-      "sizeFormatted": "38.52 KB",
-      "timestamp": 1788528201,
-      "modifiedAt": "2026-09-04T13:23:21.000Z"
+      "size": 39641,
+      "sizeFormatted": "38.71 KB",
+      "timestamp": 1796975538,
+      "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix",
+          "tower"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "Galbrena",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 130
+          },
+          {
+            "char": "Qiuyuan",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 135
+          },
+          {
+            "char": "ShoreKeeper",
+            "chain": 1,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 270
+          }
+        ],
+        "notes": "嘉仇守轮椅轴\n实机已跑通 复现难度视BOSS而定 队伍容易被肘 选择开局boss时请多加斟酌\n备注：轻云套；共效仅供参考"
+      }
     }
   ]
 }

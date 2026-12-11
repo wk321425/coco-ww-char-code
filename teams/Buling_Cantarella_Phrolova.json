@@ -23,10 +23,45 @@
         "Cantarella",
         "Phrolova"
       ],
-      "size": 114983,
-      "sizeFormatted": "112.29 KB",
-      "timestamp": 1791825200,
-      "modifiedAt": "2026-10-12T17:13:20.000Z"
+      "size": 115201,
+      "sizeFormatted": "112.5 KB",
+      "timestamp": 1796975538,
+      "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix",
+          "tower"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "Phrolova",
+            "chain": 2,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 100
+          },
+          {
+            "char": "Cantarella",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 150
+          },
+          {
+            "char": "Douling",
+            "chain": 6,
+            "weapon": "other",
+            "weapon_name": "核熔星盘",
+            "refine": 1,
+            "er": 180
+          }
+        ],
+        "notes": "弗坎卜轮椅轴\nv1.1.0 优化：\n· 坎特蕾拉放完 Q 协奏没满，先补满再变奏弗洛洛\n· 启动轴弗洛洛开重击改为白+黄都亮，不再被亮地面误判\n· 卜灵两段重击改为读卦象栏：卦象被吃掉就松手，缺阴/阳自动补卦象；读不到时退回外圈颜色判断\n· 卜灵 A4 的震一出现就停 A；补协奏差一点时只点 A，不再多按重击\n· 开关一次自动战斗即从启动轴重新开始\n· 16:9，2K / 1080p 已验，默认键位\n备注：卜灵也可以带其他带协奏的武器"
+      }
     }
   ]
 }

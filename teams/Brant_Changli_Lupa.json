@@ -23,10 +23,45 @@
         "Changli",
         "Lupa"
       ],
-      "size": 67214,
-      "sizeFormatted": "65.64 KB",
-      "timestamp": 1789084247,
-      "modifiedAt": "2026-09-10T23:50:47.000Z"
+      "size": 67392,
+      "sizeFormatted": "65.81 KB",
+      "timestamp": 1796975538,
+      "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix",
+          "tower"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "Changli",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 130
+          },
+          {
+            "char": "Lupa",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 120
+          },
+          {
+            "char": "Brant",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 280
+          }
+        ],
+        "notes": "长露船三火双锚半自动轴\n实机已跑通，复现难度视BOSS而定，转火问题不打，但是中间流程被打断就GG，实用性不高，可以在宝箱怪垫垫分。\nTips：1 本轴船长第一个锚下去需要手动接F处决 如果没有处决需要手动接R 这段流程始终有时间波动 不稳定 手操最稳定\n2 如果船长进场准备双锚时 回路条可能会由于boss乱动 积攒的回路条不够 虽然做了保底 但是可能最后才有锚 可以手动释放强化E 避免识别不到 漏放第一个锚（第二个锚同理，不影响流程）"
+      }
     }
   ]
 }

@@ -23,10 +23,45 @@
         "Jinhsi",
         "Shorekeeper"
       ],
-      "size": 48191,
-      "sizeFormatted": "47.06 KB",
-      "timestamp": 1791428798,
-      "modifiedAt": "2026-10-08T03:06:38.000Z"
+      "size": 48370,
+      "sizeFormatted": "47.24 KB",
+      "timestamp": 1796975538,
+      "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix",
+          "tower"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "ShoreKeeper",
+            "chain": 2,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 280
+          },
+          {
+            "char": "Jinhsi",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 122
+          },
+          {
+            "char": "Hsin",
+            "chain": 6,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 128
+          }
+        ],
+        "notes": "心汐守轮椅轴 \n实机已跑通 复现难度不高 加了很多的保底 但是由于今汐会卡CD可能会导致流程拉长最后没有4R 需要多次尝试 \n10/7 优化了部分流程"
+      }
     }
   ]
 }

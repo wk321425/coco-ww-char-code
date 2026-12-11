@@ -61,10 +61,45 @@
         "Chisa",
         "Ciaccona"
       ],
-      "size": 29753,
-      "sizeFormatted": "29.06 KB",
-      "timestamp": 1789601910,
-      "modifiedAt": "2026-09-16T23:38:30.000Z"
+      "size": 29944,
+      "sizeFormatted": "29.24 KB",
+      "timestamp": 1796975538,
+      "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix",
+          "tower"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "Cartethyia",
+            "chain": 3,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 130
+          },
+          {
+            "char": "Ciaccona",
+            "chain": 0,
+            "weapon": "any",
+            "weapon_name": "",
+            "refine": null,
+            "er": 140
+          },
+          {
+            "char": "Chisa",
+            "chain": 0,
+            "weapon": "any",
+            "weapon_name": "",
+            "refine": null,
+            "er": 150
+          }
+        ],
+        "notes": "卡夏千4R8下落轴\n实机已跑通，稳定度尚可，已经加了部分保底，流程中间转火可能会乱轴 在卡提R2前后问题不大。\n备注：奶套"
+      }
     }
   ]
 }

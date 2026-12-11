@@ -177,10 +177,45 @@
             "Chisa",
             "Denia"
           ],
-          "size": 108792,
-          "sizeFormatted": "106.24 KB",
-          "timestamp": 1788047264,
-          "modifiedAt": "2026-08-29T23:47:44.000Z"
+          "size": 108988,
+          "sizeFormatted": "106.43 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Aemeath",
+                "chain": 6,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 120
+              },
+              {
+                "char": "Denia",
+                "chain": 0,
+                "weapon": "other",
+                "weapon_name": "其他",
+                "refine": 1,
+                "er": 130
+              },
+              {
+                "char": "Chisa",
+                "chain": 0,
+                "weapon": "other",
+                "weapon_name": "其他",
+                "refine": 1,
+                "er": 120
+              }
+            ],
+            "notes": "非椰果只打4R保下限脚本（基于楽山原版爱达千17s启动微调）\n配置条件：\n爱弥斯 6链，千咲 0链，达妮娅 0链（更低未测试，理论上0链可用，轴并不依赖小爱一链）\n效率面板：爱弥斯 120%，千咲 120%，达妮娅 130%（更低不推荐，循环可能会卡住）\n轴体说明：本版本主要解决楽山原版爱达千17s脚本在部分机型启动轴千咲协奏打不满导致延奏丢失的问题，定位为非椰果向保下限脚本，优先保证流程完整跑通。实测启动轴一般在23秒以内完成（受机型和怪物站位影响会有浮动）。\n本机实测复现成功率过半，流程完整度较高\n，出分容易。建议确保网络稳定，关闭游戏内插帧，保持稳定帧率。"
+          }
         },
         {
           "filename": "Aemeath_Chisa_Denia_楽山_1.0.0.zip",
@@ -196,10 +231,45 @@
             "Chisa",
             "Denia"
           ],
-          "size": 104220,
-          "sizeFormatted": "101.78 KB",
-          "timestamp": 1787839862,
-          "modifiedAt": "2026-08-27T14:11:02.000Z"
+          "size": 104422,
+          "sizeFormatted": "101.97 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Chisa",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 139
+              },
+              {
+                "char": "Denia",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 135
+              },
+              {
+                "char": "Aemeath",
+                "chain": 6,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 125
+              }
+            ],
+            "notes": "爱达千17S启动+轮椅循环\n实机已跑通 复现难度中等 主要问题为启动轴受个人环境不同，容易失败。最好确保网络无波动 关闭游戏内插帧 能够稳定60帧 \n需要说明，OK的轴并非完美，只要流程跑的通，不损失过多伤害即可视为接受，如果在意流程完美程度和伤害，请尝试手操。\nTips：如果发现启动轴最后爱弥斯变奏入场强化E没有亮起就重开\n如果发现启动轴爱弥斯仅在达尼娅R2后变奏一次，但强化E亮起 可以继续 但是会损失后续伤害 \n如果发现启动轴最后爱弥斯两次变奏入场成功，且强化E亮起，但是在R1释放前灭了，也视为失败，需要重开\n成功启动的标志为启动轴爱弥斯两次变奏入场且R1后能够接上强化E 此为完美复现\n如果失败，可以开关一下自动战斗的开关，可以更快的进行下次尝试\n备注：仅为参考"
+          }
         },
         {
           "filename": "Aemeath_Chisa_Denia_楽山_1.0.1.zip",
@@ -215,10 +285,45 @@
             "Chisa",
             "Denia"
           ],
-          "size": 93760,
-          "sizeFormatted": "91.56 KB",
-          "timestamp": 1787841084,
-          "modifiedAt": "2026-08-27T14:31:24.000Z"
+          "size": 93955,
+          "sizeFormatted": "91.75 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Chisa",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 139
+              },
+              {
+                "char": "Denia",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 135
+              },
+              {
+                "char": "Aemeath",
+                "chain": 6,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 125
+              }
+            ],
+            "notes": "爱达千三光翼5R2椰果轴\n实机已跑通（启动+循环，由于转火未能实现最后一个R2），复现难度极高，需要宝箱怪启动，网络无波动，在关闭游戏内插帧的情况下，需要稳定60帧及以上\nTips：如果发现启动轴最后爱弥斯变奏入场强化E没有亮起就重开\n如果发现启动轴爱弥斯仅在达尼娅R2后变奏一次，但强化E亮起 需要重开\n如果发现启动轴最后爱弥斯两次变奏入场成功，且强化E亮起，但是在R1释放前灭了，也视为失败，需要重开\n成功启动的标志为启动轴爱弥斯两次变奏入场且R1后能够接上强化E 此为完美复现\n如果失败，可以开关一下自动战斗的开关，可以更快的进行下次尝试\n备注：共效仅为参考"
+          }
         }
       ]
     },
@@ -266,10 +371,45 @@
             "Lynae",
             "Mornye"
           ],
-          "size": 92780,
-          "sizeFormatted": "90.61 KB",
-          "timestamp": 1791762759,
-          "modifiedAt": "2026-10-11T23:52:39.000Z"
+          "size": 92995,
+          "sizeFormatted": "90.82 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Mornye",
+                "chain": 1,
+                "weapon": "other",
+                "weapon_name": "异响",
+                "refine": 5,
+                "er": 290
+              },
+              {
+                "char": "Linnai",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 142
+              },
+              {
+                "char": "Aemeath",
+                "chain": 6,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 128
+              }
+            ],
+            "notes": "爱琳莫5R2椰果轴 （0链爱适用）\n\n此轴已经实机跑通，可以复现，但是实战中BOSS不同，转火次数不同，复现成功率较低，切本轴没有保底机制，如果被肘次数过多，可能会导致彻底失败，使用时请注意\n\n【优化】10/12\n1. 中途重来更方便：被打断、击飞或者转火把轴打乱了，不用重进副本，关一次自动战斗再打开，就会从启动轴第一步重新打。开关时如果琳奈在场，会直接切给莫宁起手，不会先把琳奈的 E 和 R 用掉。\n2. 循环轴琳奈重击接大招更稳：琳奈蓄力重击有两段伤害。旧版看到第一段后固定等 0.45 秒再开 R，两段挨得近的时候，R 会拖到空翻收招之后才出。现在等第二段伤害一打出来就马上开 R，大约快 0.2~0.5 秒，也不会把第二段打断。"
+          }
         },
         {
           "filename": "Aemeath_Lynae_Mornye_楽山_2.0.0.zip",
@@ -285,10 +425,45 @@
             "Lynae",
             "Mornye"
           ],
-          "size": 117696,
-          "sizeFormatted": "114.94 KB",
-          "timestamp": 1791762694,
-          "modifiedAt": "2026-10-11T23:51:34.000Z"
+          "size": 117902,
+          "sizeFormatted": "115.14 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Mornye",
+                "chain": 1,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 290
+              },
+              {
+                "char": "Linnai",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 142
+              },
+              {
+                "char": "Aemeath",
+                "chain": 6,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 128
+              }
+            ],
+            "notes": "爱琳莫5R2（1链及以上爱弥斯限定）\n实机已通过，复现难度高，转火次数多复现难度继续加大，最好分辨率在2K/1K下，保证游戏ping值稳定且不卡，游戏内插帧开关关闭可以稳定120帧及以上（可以开启N卡插帧），优化了重启流程，现在流程错误可以马上关闭自动战斗开关再开启，重置启动流程。建议宝箱开，或者大体型boss开，避免琳奈协奏能量吃不满。\n备注：共效仅为参考"
+          }
         },
         {
           "filename": "Aemeath_Lynae_Mornye_楽山_3.2.0.zip",
@@ -304,10 +479,46 @@
             "Lynae",
             "Mornye"
           ],
-          "size": 11366,
-          "sizeFormatted": "11.1 KB",
-          "timestamp": 1795516753,
-          "modifiedAt": "2026-11-24T10:39:13.000Z"
+          "size": 11567,
+          "sizeFormatted": "11.3 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower",
+              "wastes"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Aemeath",
+                "chain": 6,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 125
+              },
+              {
+                "char": "Linnai",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 140
+              },
+              {
+                "char": "Mornye",
+                "chain": 1,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 260
+              }
+            ],
+            "notes": "爱琳莫进阶轮椅轴优化版\n实机已跑通，在原有作者的基础上进行了识别和操作上的优化，复现难度低，矩阵深塔最好小爱起手，海墟上半莫宁起手应该也是可以打的。实测一圈约48~52秒。\nv3.1.0：修复了莫宁可能R的CD未好，导致流程错误的问题\nv3.2.0：莫宁R没好不再原地等，直接空中A，途中R好了再插进去放\n提醒：画面16:9、默认键位、HUD不缩放"
+          }
         }
       ]
     },
@@ -368,10 +579,45 @@
             "Iuno",
             "Shorekeeper"
           ],
-          "size": 60649,
-          "sizeFormatted": "59.23 KB",
-          "timestamp": 1788385431,
-          "modifiedAt": "2026-09-02T21:43:51.000Z"
+          "size": 60850,
+          "sizeFormatted": "59.42 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "ShoreKeeper",
+                "chain": 1,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 275
+              },
+              {
+                "char": "Iuno",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 128
+              },
+              {
+                "char": "Augusta",
+                "chain": 2,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 125
+              }
+            ],
+            "notes": "日月守2旋1升轮椅轴\n实机已跑通 复现难度视boss而定 宝箱开很稳定 但是遇见粪怪 基本上只能打3R 角色机制导致自动战斗无法稳定实现4R \nTips：对于奥古斯塔的流程增加了保底机制。如果在奥古斯塔的流程中被肘，可以点按鼠标右键激活保底机制，代码将不在走固定流程而是尽快打满能量EEER2离场。也可以在此期间自行手动释放技能普攻等，但是后果就是后续的奥古斯塔的轴大概率会乱，所以选什么怪开请自行斟酌。\n备注：仅供参考 月最好135左右"
+          }
         },
         {
           "filename": "Augusta_Iuno_Shorekeeper_楽山_2.0.0.zip",
@@ -387,10 +633,45 @@
             "Iuno",
             "Shorekeeper"
           ],
-          "size": 54305,
-          "sizeFormatted": "53.03 KB",
-          "timestamp": 1792372592,
-          "modifiedAt": "2026-10-19T01:16:32.000Z"
+          "size": 54501,
+          "sizeFormatted": "53.22 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Augusta",
+                "chain": 2,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 125
+              },
+              {
+                "char": "Iuno",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 128
+              },
+              {
+                "char": "ShoreKeeper",
+                "chain": 2,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 275
+              }
+            ],
+            "notes": "日月守2旋2升进阶轴 \n实机已跑通 复现难度视boss而定 尽量不要打总是飞天的boss 如果最后一轮时间不够 可以自己手动提前长按R2打R2伤害即可 \ntips：奥古斯塔开局前需要等待4S 等待一柄剑\n建议在2K/1K分辨率下运行，关闭游戏内插帧开关 开启120帧开关 确保游戏帧数够高且稳定 可以开启N卡插帧 确保网络环境良好稳定\n备注：仅供参考 月最好135左右"
+          }
         }
       ]
     },
@@ -419,10 +700,45 @@
             "Changli",
             "Lupa"
           ],
-          "size": 67214,
-          "sizeFormatted": "65.64 KB",
-          "timestamp": 1789084247,
-          "modifiedAt": "2026-09-10T23:50:47.000Z"
+          "size": 67392,
+          "sizeFormatted": "65.81 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Changli",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 130
+              },
+              {
+                "char": "Lupa",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 120
+              },
+              {
+                "char": "Brant",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 280
+              }
+            ],
+            "notes": "长露船三火双锚半自动轴\n实机已跑通，复现难度视BOSS而定，转火问题不打，但是中间流程被打断就GG，实用性不高，可以在宝箱怪垫垫分。\nTips：1 本轴船长第一个锚下去需要手动接F处决 如果没有处决需要手动接R 这段流程始终有时间波动 不稳定 手操最稳定\n2 如果船长进场准备双锚时 回路条可能会由于boss乱动 积攒的回路条不够 虽然做了保底 但是可能最后才有锚 可以手动释放强化E 避免识别不到 漏放第一个锚（第二个锚同理，不影响流程）"
+          }
         }
       ]
     },
@@ -502,10 +818,45 @@
             "Hsin",
             "Suisui"
           ],
-          "size": 53351,
-          "sizeFormatted": "52.1 KB",
-          "timestamp": 1791515900,
-          "modifiedAt": "2026-10-09T03:18:20.000Z"
+          "size": 53619,
+          "sizeFormatted": "52.36 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Suisui",
+                "chain": 0,
+                "weapon": "other",
+                "weapon_name": "奇幻变奏",
+                "refine": 5,
+                "er": 260
+              },
+              {
+                "char": "Douling",
+                "chain": 6,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 235
+              },
+              {
+                "char": "Hsin",
+                "chain": 6,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 128
+              }
+            ],
+            "notes": "心卜穗轮椅轴 \n实机已跑通 复现难度视boss而定 由于此轴对于卜灵协奏把握比较高 而卜灵又容易被肘 可能需要排boss和一定的凹 轴参考B站UP主长风ei 可以自己查看流程\n心卜穗 v1.2.0 优化说明（相对 v1.1.0）\n\n配置要求不变：心用共鸣模态·电磁（6 链心实测）；16:9，默认键位（右键闪避、F 处决）；切人按角色不按编队，编队顺序随意；4K/2K/1080/720 都验过。\n\n【卜灵】\n1. 新增卦象识别：直接读角色栏上方的卦象栏（艮/震），两段强化重击一打出来就松手，不用再等重击图标外圈变色，每段省 0.3 秒左右（实机第一段约 1.2 秒，第二段约 0.7 秒）。\n2. 以前偶尔把\"震震震震\"误判成重击没出，白开 R。现在按卦象判断，凑不出一阴一阳会补艮或补震；补了会把协奏攒满的话就不补，直接开 R。\n3. 穗穗 E 完切卜灵有时是空中进场，2A 打成下落（给震不给艮）。现在能认出来，再补一轮 2A 并省掉跳 A，卦象和协奏跟正常一样。\n4. A4 的震一出现就停 A，马上接重击。\n5. 第二格启动轴和循环轴统一成：2A → 协奏补满 → Q → 马上变奏心。协奏已满就不再白按一发重击（约 1.4 秒），只差一点时点普攻补。\n6. 变奏心的时刻从 6.30 秒提前到 6.12 秒（仍在穗穗第一次翾舞之后，心第二段照样吃到烟岚）。Q 放在等待的最后，按完正好切人。\n7. 卦象栏读不到时（外语客户端、改过 HUD 等），自动退回原来看重击图标外圈颜色的判断。\n\n【心】\n1. 转相提速：应世心一清空就松开重击（步红尘不会被打断），从这一刻起连按 R，转相一解锁就放出。实机从清空到转相出手，由 2.1～2.6 秒缩短到 1.7～2.2 秒。\n2. 去掉心第一段的 5 秒下限：按住重击最早提前到上场 1.9 秒（视频是 1.94 秒），转相演完直接切卜灵，卜灵照样赶得上穗穗第一次翾舞。\n3. 万阙垂天如果把这一波怪清掉了，会等新怪刷出来（最多 4 秒）再变奏穗穗。穗穗变奏入场要打中怪才回协奏，打空的话后面大招前协奏不够，心第一段就不是变奏入场了。\n\n【穗穗】\n1. 大招前协奏不到 82% 一定先补够（大招只回 20 协奏），不再因为\"濯雨时快结束\"跳过补协奏，保证大招后能变奏心。\n\n【通用】\n1. 修正协奏环误读：框架偶尔把已经满了的协奏环读成 99%（环满了但没认成闭合），导致多打好几下普攻才切人。现在面积已满、连续 3 帧就当满。\n\n【注意】\n- 只用 6 链心实测过，低链数没测。\n- 变奏心时刻的余量收得比较紧（6.12 秒）。如果发现心第二段没吃到烟岚的攻击加成，请反馈。\n- 清场后等新怪最多 4 秒，整场打完等不到会照常切人。\n备注：带非加协奏类武器；带轻云套"
+          }
         }
       ]
     },
@@ -534,10 +885,45 @@
             "Lucy",
             "Rebecca"
           ],
-          "size": 54035,
-          "sizeFormatted": "52.77 KB",
-          "timestamp": 1789440483,
-          "modifiedAt": "2026-09-15T02:48:03.000Z"
+          "size": 54235,
+          "sizeFormatted": "52.96 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Lucy",
+                "chain": 4,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 120
+              },
+              {
+                "char": "Rebecca",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 132
+              },
+              {
+                "char": "Douling",
+                "chain": 6,
+                "weapon": "other",
+                "weapon_name": "奇幻",
+                "refine": 1,
+                "er": 190
+              }
+            ],
+            "notes": "露丽卜轮椅轴\n实机已跑通，复现难度视boss而定，一般来说问题不大。不清楚2链一下露西大招对于选择项有什么影响，如果有问题可以联系我。\n由于卜灵稳定性不高，容易爆轴\nTips：露西和丽贝卡大招需要视野里有怪物，如果怪物飞天需要手动调整下视角"
+          }
         }
       ]
     },
@@ -630,10 +1016,45 @@
             "Cantarella",
             "Phrolova"
           ],
-          "size": 114983,
-          "sizeFormatted": "112.29 KB",
-          "timestamp": 1791825200,
-          "modifiedAt": "2026-10-12T17:13:20.000Z"
+          "size": 115201,
+          "sizeFormatted": "112.5 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Phrolova",
+                "chain": 2,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 100
+              },
+              {
+                "char": "Cantarella",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 150
+              },
+              {
+                "char": "Douling",
+                "chain": 6,
+                "weapon": "other",
+                "weapon_name": "核熔星盘",
+                "refine": 1,
+                "er": 180
+              }
+            ],
+            "notes": "弗坎卜轮椅轴\nv1.1.0 优化：\n· 坎特蕾拉放完 Q 协奏没满，先补满再变奏弗洛洛\n· 启动轴弗洛洛开重击改为白+黄都亮，不再被亮地面误判\n· 卜灵两段重击改为读卦象栏：卦象被吃掉就松手，缺阴/阳自动补卦象；读不到时退回外圈颜色判断\n· 卜灵 A4 的震一出现就停 A；补协奏差一点时只点 A，不再多按重击\n· 开关一次自动战斗即从启动轴重新开始\n· 16:9，2K / 1080p 已验，默认键位\n备注：卜灵也可以带其他带协奏的武器"
+          }
         }
       ]
     },
@@ -726,10 +1147,45 @@
             "Mornye",
             "Phrolova"
           ],
-          "size": 101472,
-          "sizeFormatted": "99.09 KB",
-          "timestamp": 1791824356,
-          "modifiedAt": "2026-10-12T16:59:16.000Z"
+          "size": 101694,
+          "sizeFormatted": "99.31 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Mornye",
+                "chain": 1,
+                "weapon": "other",
+                "weapon_name": "异响",
+                "refine": 5,
+                "er": 260
+              },
+              {
+                "char": "Cantarella",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 150
+              },
+              {
+                "char": "Phrolova",
+                "chain": 2,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 100
+              }
+            ],
+            "notes": "弗坎莫轮椅轴\n实机已跑通 复现难度中 主要问题在于可能打不出最后一个一日谱 只能4谱 对于面对一些粪怪 可以在操控弗洛洛或者坎的时候 手动闪避一下 不影响流程 但是一旦手动闪避接入 一般情况下是打不出5谱的\n注意：由于本次对于弗和坎的强化技能一些图像颜色检测是基于本人环境截图 有可能会在一些人的显示环境里识别不够稳定\nv1.1.1 优化：\n· 弗洛洛攒音符按「4A8赫」重做：第一轮 A3→闪避→强化A→普通E→强化A，之后每轮 A3→闪避→强化A\n· Q 改为强化A 出手后再按，不再吞掉强化A\n· 音符满、鼠标指示一亮立刻重击（强化重击有 25 秒冷却，音符先满时多打一会儿属正常）\n· 循环轴第一轮按音符形状判断 A3 是否打中，不受红色特效干扰\n· 坎特蕾拉强化E 改按环的真实颜色识别，漏按时放 Q 前补按（修复 v1.1.0 强化E 按不出）\n· 开关一次自动战斗即从启动轴重新开始\n· 16:9，2K / 1080p 已验，默认键位\n备注：仅供参考"
+          }
         }
       ]
     },
@@ -758,10 +1214,45 @@
             "Carlotta",
             "Zhezhi"
           ],
-          "size": 43310,
-          "sizeFormatted": "42.29 KB",
-          "timestamp": 1788692734,
-          "modifiedAt": "2026-09-06T11:05:34.000Z"
+          "size": 43505,
+          "sizeFormatted": "42.49 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Carlotta",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 120
+              },
+              {
+                "char": "Zhezhi",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 132
+              },
+              {
+                "char": "Douling",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 200
+              }
+            ],
+            "notes": "柯折卜轮椅轴\n实机已跑通 复现难度低 本身该队伍就比较轮椅 但是在面对一些粪怪时 卜灵和折枝还是容易被肘 已做出相应的保底措施 也可以自己加入闪避 柯莱塔大招期间可以自主调整走位和闪避 不影响流程\n备注：卜灵为模板角色"
+          }
         }
       ]
     },
@@ -828,10 +1319,45 @@
             "Chisa",
             "Ciaccona"
           ],
-          "size": 29753,
-          "sizeFormatted": "29.06 KB",
-          "timestamp": 1789601910,
-          "modifiedAt": "2026-09-16T23:38:30.000Z"
+          "size": 29944,
+          "sizeFormatted": "29.24 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Cartethyia",
+                "chain": 3,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 130
+              },
+              {
+                "char": "Ciaccona",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 140
+              },
+              {
+                "char": "Chisa",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 150
+              }
+            ],
+            "notes": "卡夏千4R8下落轴\n实机已跑通，稳定度尚可，已经加了部分保底，流程中间转火可能会乱轴 在卡提R2前后问题不大。\n备注：奶套"
+          }
         }
       ]
     },
@@ -860,10 +1386,46 @@
             "Ciaccona",
             "Rover"
           ],
-          "size": 58614,
-          "sizeFormatted": "57.24 KB",
-          "timestamp": 1788314382,
-          "modifiedAt": "2026-09-02T01:59:42.000Z"
+          "size": 58841,
+          "sizeFormatted": "57.46 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Cartethyia",
+                "chain": 3,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 126
+              },
+              {
+                "char": "Ciaccona",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 132
+              },
+              {
+                "char": "Rover",
+                "form": "aero",
+                "chain": 6,
+                "weapon": "other",
+                "weapon_name": "血誓盟约",
+                "refine": 1,
+                "er": 172
+              }
+            ],
+            "notes": "卡夏风双下落4R2轴 \n2026/9/2优化：小卡第二次下落流程E与闪避之间增加0.2S间隔\n实机已跑通 复现难度中等 角色机制问题以及怪物机制问题，被肘大概率需要重开 虽然在部分流程中增加了保底机制 但是双下落的容错不够多，大概率会爆轴 为了增加容错时间把大卡最后的A5给取消掉了 相比于标准双下落会损失一些伤害 \nTips：F进入战斗后应该快速点击鼠标中键，加速锁定怪物 如果需要重开 请在实时触发中找到自动战斗开关 手动开关一次，以用来重置流程 请确保网络环境流畅，不跳ping。如果流程一直失败，请考虑关闭游戏内插帧，在原生环境下稳定60帧及以上再测试（可以使用N卡插帧）\n备注：共效仅供参考"
+          }
         }
       ]
     },
@@ -892,10 +1454,45 @@
             "Ciaccona",
             "Youhu"
           ],
-          "size": 31916,
-          "sizeFormatted": "31.17 KB",
-          "timestamp": 1793188855,
-          "modifiedAt": "2026-10-28T12:00:55.000Z"
+          "size": 32115,
+          "sizeFormatted": "31.36 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Cartethyia",
+                "chain": 3,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 130
+              },
+              {
+                "char": "Ciaccona",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 150
+              },
+              {
+                "char": "Youhu",
+                "chain": 6,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": null
+              }
+            ],
+            "notes": "卡夏5R10下轴（2链卡限定）\n实机已跑通，复现难度较高，主要问题在于启动轮次需要稳定，建议宝箱开，或者开局攻击欲望不高的BOSS开，本轴全场容错在2S 但如果中间打的很差 应该也有4R\n备注：釉瑚不上场"
+          }
         }
       ]
     },
@@ -924,10 +1521,45 @@
             "Jinhsi",
             "Verina"
           ],
-          "size": 36430,
-          "sizeFormatted": "35.58 KB",
-          "timestamp": 1789731847,
-          "modifiedAt": "2026-09-18T11:44:07.000Z"
+          "size": 36613,
+          "sizeFormatted": "35.75 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Changli",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 120
+              },
+              {
+                "char": "Jinhsi",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 120
+              },
+              {
+                "char": "Verina",
+                "chain": 6,
+                "weapon": "other",
+                "weapon_name": "奇幻",
+                "refine": 5,
+                "er": 260
+              }
+            ],
+            "notes": "龙凤维轮椅轴\n实机已跑通，增加了部分保底 流程并不十分稳定 有链度可以勉强混个5000 或者打打宝箱"
+          }
         }
       ]
     },
@@ -988,10 +1620,45 @@
             "Suisui",
             "Yangyang: Xuanling"
           ],
-          "size": 45838,
-          "sizeFormatted": "44.76 KB",
-          "timestamp": 1787625006,
-          "modifiedAt": "2026-08-25T02:30:06.000Z"
+          "size": 46029,
+          "sizeFormatted": "44.95 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Suisui",
+                "chain": 0,
+                "weapon": "other",
+                "weapon_name": "奇幻",
+                "refine": 5,
+                "er": 270
+              },
+              {
+                "char": "Chisa",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 139
+              },
+              {
+                "char": "YangYangSp",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 145
+              }
+            ],
+            "notes": "秧千穗轮椅轴\n一号位穗穗 二号位千咲 三号位秧秧\n实机跑通率高，增加了部分保底机制，但由于boss攻击模式不同，仍有可能出现问题。"
+          }
         },
         {
           "filename": "Chisa_Suisui_Yangyang__Xuanling_楽山_2.0.0.zip",
@@ -1007,10 +1674,45 @@
             "Suisui",
             "Yangyang: Xuanling"
           ],
-          "size": 76620,
-          "sizeFormatted": "74.82 KB",
-          "timestamp": 1790564787,
-          "modifiedAt": "2026-09-28T03:06:27.000Z"
+          "size": 76806,
+          "sizeFormatted": "75.01 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Suisui",
+                "chain": 0,
+                "weapon": "other",
+                "weapon_name": "奇幻",
+                "refine": 5,
+                "er": 270
+              },
+              {
+                "char": "Chisa",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 139
+              },
+              {
+                "char": "YangYangSp",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 145
+              }
+            ],
+            "notes": "秧千穗2羽1苍4R轴\n实机已跑通，演示视频可以查看B站，与作者ID同名\n建议游戏环境在不开启游戏内插帧（可以开N卡插帧）的情况下，稳定在60帧及以上，且网络环境稳定。"
+          }
         }
       ]
     },
@@ -1039,10 +1741,44 @@
             "Hiyuki",
             "Youhu"
           ],
-          "size": 9562,
-          "sizeFormatted": "9.34 KB",
-          "timestamp": 1790681023,
-          "modifiedAt": "2026-09-29T11:23:43.000Z"
+          "size": 9701,
+          "sizeFormatted": "9.47 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "farm4c"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Hiyuki",
+                "chain": 4,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": null
+              },
+              {
+                "char": "Youhu",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": null
+              },
+              {
+                "char": "Chixia",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": null
+              }
+            ],
+            "notes": "4/6链绯雪单人刷4C队 \n一号位绯雪 二号位釉瑚 三号位赤霞 \n大世界boss最好手动跑过去 再开始刷 \n刷的设置里关闭使用解放共鸣"
+          }
         }
       ]
     },
@@ -1122,10 +1858,45 @@
             "Mornye",
             "Qingxiao"
           ],
-          "size": 65650,
-          "sizeFormatted": "64.11 KB",
-          "timestamp": 1787352088,
-          "modifiedAt": "2026-08-21T22:41:28.000Z"
+          "size": 65824,
+          "sizeFormatted": "64.28 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Qingxiao",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": null
+              },
+              {
+                "char": "Denia",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": null
+              },
+              {
+                "char": "Mornye",
+                "chain": 0,
+                "weapon": "other",
+                "weapon_name": "异响",
+                "refine": 5,
+                "er": null
+              }
+            ],
+            "notes": "清达莫轮切轮椅轴\n实机已跑通 样本为01清01达00莫（精5异响）1号位清2号位达3号位莫\n高金队伍可能会损失伤害\n实机加了诸多保底机制 复现率高 \n但是依旧有被肘 或者莫宁E技能空了以后 轴长拉长 或者处决不及时损失伤害的情况，属于不可抗力\n目前此版本跑通无压力 依旧有改善空间，等待后续优化"
+          }
         },
         {
           "filename": "Denia_Mornye_Qingxiao_楽山_1.0.2.zip",
@@ -1141,10 +1912,45 @@
             "Mornye",
             "Qingxiao"
           ],
-          "size": 79496,
-          "sizeFormatted": "77.63 KB",
-          "timestamp": 1788807192,
-          "modifiedAt": "2026-09-07T18:53:12.000Z"
+          "size": 79673,
+          "sizeFormatted": "77.81 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Qingxiao",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 130
+              },
+              {
+                "char": "Denia",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 135
+              },
+              {
+                "char": "Mornye",
+                "chain": 1,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 270
+              }
+            ],
+            "notes": "清达莫5R5Z轴\n环境参考：2K分辨率下N卡4X插帧稳定在240帧，ping值在130左右\n  实机已跑通，R2宝箱开，目前一次转火可以跑通，二次转火没有测试，成功情况未知。流程并不十分完美，但是尚可接受，主要为清霄R的CD未转好，暂时不知道如何解决。\n  轴未设置保底，被肘即重开\n  演示视频可以去B站搜本人昵称，用作参考"
+          }
         }
       ]
     },
@@ -1173,10 +1979,45 @@
             "Lupa",
             "Mornye"
           ],
-          "size": 33768,
-          "sizeFormatted": "32.98 KB",
-          "timestamp": 1792197782,
-          "modifiedAt": "2026-10-17T00:43:02.000Z"
+          "size": 33945,
+          "sizeFormatted": "33.15 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Galbrena",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 120
+              },
+              {
+                "char": "Lupa",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 125
+              },
+              {
+                "char": "Mornye",
+                "chain": 1,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 260
+              }
+            ],
+            "notes": "嘉露莫轮椅轴\n实机已跑通 复现难度低 增加了诸多嘉贝与露帕的流程保底\n建议在关闭游戏内插帧开关与开启120帧 确保游戏帧率至少大于60（可以开启N卡插帧） 关闭显示器的HDR 分辨率最好为2K/1K"
+          }
         }
       ]
     },
@@ -1205,10 +2046,45 @@
             "Qiuyuan",
             "Shorekeeper"
           ],
-          "size": 39447,
-          "sizeFormatted": "38.52 KB",
-          "timestamp": 1788528201,
-          "modifiedAt": "2026-09-04T13:23:21.000Z"
+          "size": 39641,
+          "sizeFormatted": "38.71 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Galbrena",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 130
+              },
+              {
+                "char": "Qiuyuan",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 135
+              },
+              {
+                "char": "ShoreKeeper",
+                "chain": 1,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 270
+              }
+            ],
+            "notes": "嘉仇守轮椅轴\n实机已跑通 复现难度视BOSS而定 队伍容易被肘 选择开局boss时请多加斟酌\n备注：轻云套；共效仅供参考"
+          }
         }
       ]
     },
@@ -1237,10 +2113,45 @@
             "Lucilla",
             "Suisui"
           ],
-          "size": 44645,
-          "sizeFormatted": "43.6 KB",
-          "timestamp": 1793665715,
-          "modifiedAt": "2026-11-03T00:28:35.000Z"
+          "size": 44839,
+          "sizeFormatted": "43.79 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Suisui",
+                "chain": 0,
+                "weapon": "other",
+                "weapon_name": "奇幻变奏",
+                "refine": 5,
+                "er": 260
+              },
+              {
+                "char": "Lucilla",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 100
+              },
+              {
+                "char": "Hiyuki",
+                "chain": 6,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 120
+              }
+            ],
+            "notes": "绯洛穗4R22居（需2链绯雪）\n实机已跑通，由于启动轮容错较低 建议宝箱启动 \n后续如果转火过多循环轴可能只能打出4居\n对于电脑配置要求稍高，需要1K/2K分辨率下 保证原生帧数尽可能的高，网络稳定"
+          }
         },
         {
           "filename": "Hiyuki_Lucilla_Suisui_楽山_1.0.1.zip",
@@ -1256,10 +2167,45 @@
             "Lucilla",
             "Suisui"
           ],
-          "size": 24851,
-          "sizeFormatted": "24.27 KB",
-          "timestamp": 1789339976,
-          "modifiedAt": "2026-09-13T22:52:56.000Z"
+          "size": 25033,
+          "sizeFormatted": "24.45 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Suisui",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 270
+              },
+              {
+                "char": "Lucilla",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 161
+              },
+              {
+                "char": "Hiyuki",
+                "chain": 6,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 127
+              }
+            ],
+            "notes": "绯洛穗启动5居循环4居轴\n实机已跑通，本次为上个版本的优化，优化了绯雪在最后一段居合当中释放不流畅 以及强化重击和R2之间会发呆的问题"
+          }
         },
         {
           "filename": "Hiyuki_Lucilla_Suisui_楽山_1.1.1.zip",
@@ -1275,10 +2221,45 @@
             "Lucilla",
             "Suisui"
           ],
-          "size": 37187,
-          "sizeFormatted": "36.32 KB",
-          "timestamp": 1791802795,
-          "modifiedAt": "2026-10-12T10:59:55.000Z"
+          "size": 37389,
+          "sizeFormatted": "36.51 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Suisui",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 270
+              },
+              {
+                "char": "Lucilla",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 161
+              },
+              {
+                "char": "Hiyuki",
+                "chain": 6,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 127
+              }
+            ],
+            "notes": "绯洛穗启动3居循环4居轴\n实机已跑通。v1.1.0 优化：\n1. 绯雪启动轴缩短为 A3→处决(有提示时)/闪避→EE→三居合→重击→R2，开场容错更高\n2. 穗穗启动轴强化E被打断会补按，确认放出才往下走\n3. 穗穗循环轴：回路满了R没亮会继续打到亮；没攒满三格时改普攻；放R前协奏不够先补\n4. 绯雪R2打死怪后先等下一波再切穗穗，不再愣住\n5. 洛瑟拉长按E按录屏校准到完美焦距(0.95s)，对焦期间连点R，回路一满马上开R\n6. 洛瑟拉变奏入场更早按E；变身结束协奏满就切绯雪，不再多A一下\nv1.1.1 优化：\n1. 洛瑟拉对焦成功后等追光结算完(约0.9s)再开R，不再打断追光少拿协奏，保证绯雪能变奏入场\n2. 洛瑟拉判断R是否放出更严格，被特效挡住画面不会误判成已放出而停按R\n3. 洛瑟拉回场时如果还在变身(追忆)状态，会自动长按攻击把照片打完退出，再正常交棒\n4. 修复R刚好在超时前放出时不打变身段、带着变身状态下场的问题"
+          }
         },
         {
           "filename": "Hiyuki_Lucilla_Suisui_进入光明2绯0洛3穗_1.0.0.zip",
@@ -1409,10 +2390,45 @@
             "Jinhsi",
             "Shorekeeper"
           ],
-          "size": 48191,
-          "sizeFormatted": "47.06 KB",
-          "timestamp": 1791428798,
-          "modifiedAt": "2026-10-08T03:06:38.000Z"
+          "size": 48370,
+          "sizeFormatted": "47.24 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "ShoreKeeper",
+                "chain": 2,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 280
+              },
+              {
+                "char": "Jinhsi",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 122
+              },
+              {
+                "char": "Hsin",
+                "chain": 6,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 128
+              }
+            ],
+            "notes": "心汐守轮椅轴 \n实机已跑通 复现难度不高 加了很多的保底 但是由于今汐会卡CD可能会导致流程拉长最后没有4R 需要多次尝试 \n10/7 优化了部分流程"
+          }
         }
       ]
     },
@@ -1441,10 +2457,45 @@
             "Lily",
             "Suoming"
           ],
-          "size": 62446,
-          "sizeFormatted": "60.98 KB",
-          "timestamp": 1795109175,
-          "modifiedAt": "2026-11-19T17:26:15.000Z"
+          "size": 62640,
+          "sizeFormatted": "61.17 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Hsin",
+                "chain": 6,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 125
+              },
+              {
+                "char": "Suoming",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 130
+              },
+              {
+                "char": "Lily",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 260
+              }
+            ],
+            "notes": "心锁梨5R2\n实机未跑通，主要是做不到不转火，理论上操作是没问题的，但是容错只有2S 太少了 只有不转火或者转火1次的情况下有可能跑通，也有可能代码有问题，但是我目前环境没办法测试了\n备注：4星共效枪"
+          }
         },
         {
           "filename": "Hsin_Lily_Suoming_楽山_轮椅_1.0.3.zip",
@@ -1460,10 +2511,45 @@
             "Lily",
             "Suoming"
           ],
-          "size": 49629,
-          "sizeFormatted": "48.47 KB",
-          "timestamp": 1795244549,
-          "modifiedAt": "2026-11-21T07:02:29.000Z"
+          "size": 49820,
+          "sizeFormatted": "48.65 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Lily",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 260
+              },
+              {
+                "char": "Suoming",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 130
+              },
+              {
+                "char": "Hsin",
+                "chain": 6,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 125
+              }
+            ],
+            "notes": "心锁莉轮椅轴\n容错率高，没什么好说的，基础队伍 比较稳定\n\n1.0.3 更新：\n· 莉莉、锁瞑放完 Q 马上接下一招（修 1080p 下莉莉终章后 R 偶尔晚 1 秒）\n\n1.0.2 更新：\n· 兼容原版 OKWW（修原版里心 R1 后不切锁暝）\n· 心插段改回 2A+E，应世心没满就多补一下 A 再 E\n· 循环轴心闪避改成 W+A 斜前闪\n· 莉莉 R 好了直接放，不等图标亮"
+          }
         }
       ]
     },
@@ -1492,10 +2578,46 @@
             "Rover",
             "Suisui"
           ],
-          "size": 43517,
-          "sizeFormatted": "42.5 KB",
-          "timestamp": 1791515920,
-          "modifiedAt": "2026-10-09T03:18:40.000Z"
+          "size": 43765,
+          "sizeFormatted": "42.74 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Suisui",
+                "chain": 0,
+                "weapon": "other",
+                "weapon_name": "奇幻",
+                "refine": 5,
+                "er": 260
+              },
+              {
+                "char": "Rover",
+                "form": "electro",
+                "chain": 2,
+                "weapon": "other",
+                "weapon_name": "千古",
+                "refine": 1,
+                "er": 168
+              },
+              {
+                "char": "Hsin",
+                "chain": 6,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 128
+              }
+            ],
+            "notes": "心雷穗轮椅轴 \n实机已跑通 复现难度低 轴参考B站UP长风ei 可以自己去看流程\n心雷穗 v1.1.0 优化说明（相对 v1.0.0）\n【心】\n1. 转相提速：应世心一清空就松开重击（步红尘不会被打断），从这一刻起连按 R，转相一解锁就放出。实机从清空到转相出手 1.8～2.2 秒。\n2. 万阙垂天能量不够时先攒：临寰宇之后认不出万阙垂天图标，说明大招能量不够。以前直接不放，心会一直留在照世相；现在先普攻攒能量（最多 5 秒），认出来再放，按了没出就再攒一下重按。实在攒不到还是不按 R（防止放成借相）。\n3. 万阙垂天如果把这一波怪清掉了，会等新怪刷出来（最多 4 秒）再变奏穗穗。穗穗变奏入场要打中怪才回协奏，打空的话后面大招前协奏不够；而且濯雨时从变奏那一刻才开始算，等这一下不耽误。\n\n【穗穗】\n1. 大招前协奏不到 82% 一定先补够（大招只回 20 协奏），不再因为\"濯雨时快结束\"跳过补协奏，保证大招后能变奏雷主。\n\n【通用】\n1. 修正协奏环误读：框架偶尔把已经满了的协奏环读成 99%（环满了但没认成闭合），导致多打好几下普攻才切人。现在面积已满、连续 3 帧就当满。\n\n【实机】\n10 月 9 日跑了 3 圈循环：转相在应世心清空后 1.8～2.2 秒出手；每圈万阙垂天清场后等新怪 0.15～2.2 秒再变奏穗穗。\n\n【注意】\n- 清场后等新怪最多 4 秒，整场打完等不到会照常切人。\n备注：带新雷套 首位3C声骸"
+          }
         }
       ]
     },
@@ -1524,10 +2646,45 @@
             "Shorekeeper",
             "Suoming"
           ],
-          "size": 59592,
-          "sizeFormatted": "58.2 KB",
-          "timestamp": 1792860979,
-          "modifiedAt": "2026-10-24T16:56:19.000Z"
+          "size": 59807,
+          "sizeFormatted": "58.41 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "ShoreKeeper",
+                "chain": 2,
+                "weapon": "other",
+                "weapon_name": "奇幻变奏",
+                "refine": 5,
+                "er": 260
+              },
+              {
+                "char": "Suoming",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 130
+              },
+              {
+                "char": "Hsin",
+                "chain": 6,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 125
+              }
+            ],
+            "notes": "心锁守5R轴（2链心）\n实机已跑通，复现难度较高，比较吃怪物刷新 \n建议使用鼠标中间尽快锁定，尽快启动\n高链心尽量在后面轮次打，尽量少转火，转火越少越容易复现\n最好分辨率在2K/1K下，保证游戏ping值稳定且不卡，游戏内插帧开关关闭可以稳定120帧及以上（可以开启N卡插帧），优化了重启流程，现在流程错误可以马上关闭自动战斗开关再开启，重置启动流程。\n备注：轻云套"
+          }
         },
         {
           "filename": "Hsin_Shorekeeper_Suoming_楽山_2.0.0.zip",
@@ -1543,10 +2700,45 @@
             "Shorekeeper",
             "Suoming"
           ],
-          "size": 66308,
-          "sizeFormatted": "64.75 KB",
-          "timestamp": 1792946177,
-          "modifiedAt": "2026-10-25T16:36:17.000Z"
+          "size": 66501,
+          "sizeFormatted": "64.94 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "ShoreKeeper",
+                "chain": 2,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 260
+              },
+              {
+                "char": "Suoming",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 130
+              },
+              {
+                "char": "Hsin",
+                "chain": 6,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 125
+              }
+            ],
+            "notes": "心锁守轮椅轴\n实机已跑通，容错很多，复现简单\n备注：轻云/新的心套装皆可"
+          }
         },
         {
           "filename": "心锁守轮椅轴日常.zip",
@@ -1594,10 +2786,45 @@
             "JingRan",
             "Shorekeeper"
           ],
-          "size": 32422,
-          "sizeFormatted": "31.66 KB",
-          "timestamp": 1790602196,
-          "modifiedAt": "2026-09-28T13:29:56.000Z"
+          "size": 32606,
+          "sizeFormatted": "31.84 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "ShoreKeeper",
+                "chain": 1,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 260
+              },
+              {
+                "char": "Iuno",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 130
+              },
+              {
+                "char": "JingRan",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 130
+              }
+            ],
+            "notes": "景月守轮椅轴\n实机已跑通，复现难度不高，如果一切顺利应该能5R 不过实战基本都是到不了5R的 以保底稳定为主 \n注意 优诺的效率最好不要低于130 更高更好 太低了可能会导致循环轴里R能量不足 虽然不会特别影响流程\n备注：首位声骸海之女"
+          }
         }
       ]
     },
@@ -1690,10 +2917,45 @@
             "Mornye",
             "Rebecca"
           ],
-          "size": 46803,
-          "sizeFormatted": "45.71 KB",
-          "timestamp": 1789440519,
-          "modifiedAt": "2026-09-15T02:48:39.000Z"
+          "size": 46992,
+          "sizeFormatted": "45.89 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Lucy",
+                "chain": 4,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 120
+              },
+              {
+                "char": "Rebecca",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 132
+              },
+              {
+                "char": "Mornye",
+                "chain": 1,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 270
+              }
+            ],
+            "notes": "露丽莫轮椅轴\n实机已跑通，复现难度视boss而定，一般来说问题不大。不清楚2链以下露西大招对于选择项有什么影响，如果有问题可以联系我。\nTips：露西和丽贝卡大招需要视野里有怪物，如果怪物飞天需要手动调整下视角"
+          }
         }
       ]
     },
@@ -1722,10 +2984,45 @@
             "Rebecca",
             "Shorekeeper"
           ],
-          "size": 41799,
-          "sizeFormatted": "40.82 KB",
-          "timestamp": 1789440534,
-          "modifiedAt": "2026-09-15T02:48:54.000Z"
+          "size": 41984,
+          "sizeFormatted": "41 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Lucy",
+                "chain": 4,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 120
+              },
+              {
+                "char": "Rebecca",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 132
+              },
+              {
+                "char": "ShoreKeeper",
+                "chain": 1,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 230
+              }
+            ],
+            "notes": "露丽守轮椅轴\n实机已跑通，复现难度视boss而定，一般来说问题不大。不清楚2链一下露西大招对于选择项有什么影响，如果有问题可以联系我。\nTips：露西和丽贝卡大招需要视野里有怪物，如果怪物飞天需要手动调整下视角"
+          }
         }
       ]
     },
@@ -1754,10 +3051,45 @@
             "Rebecca",
             "Verina"
           ],
-          "size": 44519,
-          "sizeFormatted": "43.48 KB",
-          "timestamp": 1789440551,
-          "modifiedAt": "2026-09-15T02:49:11.000Z"
+          "size": 44727,
+          "sizeFormatted": "43.68 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Lucy",
+                "chain": 4,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 120
+              },
+              {
+                "char": "Rebecca",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 132
+              },
+              {
+                "char": "Verina",
+                "chain": 6,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 190
+              }
+            ],
+            "notes": "露丽维轮椅轴\n实机已跑通，复现难度视boss而定，一般来说问题不大。不清楚2链一下露西大招对于选择项有什么影响，如果有问题可以联系我。露西共效不够的话，可能会稍微卡一下R\nTips：露西和丽贝卡大招需要视野里有怪物，如果怪物飞天需要手动调整下视角\n备注：维里奈最好2链以上；最好125-130；最好260"
+          }
         }
       ]
     },
@@ -1869,10 +3201,45 @@
             "Verina",
             "Zani"
           ],
-          "size": 65030,
-          "sizeFormatted": "63.51 KB",
-          "timestamp": 1793674575,
-          "modifiedAt": "2026-11-03T02:56:15.000Z"
+          "size": 65216,
+          "sizeFormatted": "63.69 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Zani",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 115
+              },
+              {
+                "char": "Phoebe",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 130
+              },
+              {
+                "char": "Verina",
+                "chain": 2,
+                "weapon": "other",
+                "weapon_name": "奇幻变奏",
+                "refine": 1,
+                "er": 260
+              }
+            ],
+            "notes": "赞菲维轮椅轴 \n实机已跑通，建议走地BOSS开 赞妮对空能力太差 维里奈理论上2链以下也可以使用 但是可能打不到4R fix：修改了在新版本下代码错误的问题\nv1.0.2 优化:\n· 修复赞妮开了大招被误判没开、反复按 R/E/重击补救\n· 修复 R2 按不出来, R2 后的 E 不再连按到底\n· 第三套终夜最多等 4 秒, 不亮就直接 R2"
+          }
         }
       ]
     },
@@ -1901,10 +3268,45 @@
             "Shorekeeper",
             "Sigrika"
           ],
-          "size": 59614,
-          "sizeFormatted": "58.22 KB",
-          "timestamp": 1789953231,
-          "modifiedAt": "2026-09-21T01:13:51.000Z"
+          "size": 59793,
+          "sizeFormatted": "58.39 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Xigelika",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 150
+              },
+              {
+                "char": "Qiuyuan",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 130
+              },
+              {
+                "char": "ShoreKeeper",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 260
+              }
+            ],
+            "notes": "西仇守轮切轴 \n一号位西格莉卡 二号位仇远 三号位守岸人 \n西格莉卡150共效（理论上135即可）仇远130共效守岸人260共效 \n测试已成功跑通，加装了保底机制，但由于角色机制问题，容易被肘击打断，在部分攻击欲望强的BOSS实战中容易爆轴，对空能力差，一旦BOSS起飞容易空A，请选择合适的BOSS使用。\n2026/09/21 优化了三个角色的流程"
+          }
         }
       ]
     },
@@ -1965,10 +3367,45 @@
             "Suoming",
             "Verina"
           ],
-          "size": 36541,
-          "sizeFormatted": "35.68 KB",
-          "timestamp": 1792946069,
-          "modifiedAt": "2026-10-25T16:34:29.000Z"
+          "size": 36746,
+          "sizeFormatted": "35.88 KB",
+          "timestamp": 1796975538,
+          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Sanhua",
+                "chain": 6,
+                "weapon": "other",
+                "weapon_name": "千古",
+                "refine": 1,
+                "er": 180
+              },
+              {
+                "char": "Suoming",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 125
+              },
+              {
+                "char": "Verina",
+                "chain": 6,
+                "weapon": "other",
+                "weapon_name": "奇幻变奏",
+                "refine": 1,
+                "er": 260
+              }
+            ],
+            "notes": "锁散维轮椅轴\n适用场景：【矩阵/深塔】\n实机已跑通，复现难度低，锁瞑性能太差，站场流程过长，很容易被肘，而且只能打打走地BOSS，0链维里奈应该也可以适配，增加了相关的保底，但是没有实测。\n备注：锁瞑衔梦照世套4C首位"
+          }
         }
       ]
     },

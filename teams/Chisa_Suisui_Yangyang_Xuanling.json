@@ -23,10 +23,45 @@
         "Suisui",
         "Yangyang: Xuanling"
       ],
-      "size": 45838,
-      "sizeFormatted": "44.76 KB",
-      "timestamp": 1787625006,
-      "modifiedAt": "2026-08-25T02:30:06.000Z"
+      "size": 46029,
+      "sizeFormatted": "44.95 KB",
+      "timestamp": 1796975538,
+      "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix",
+          "tower"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "Suisui",
+            "chain": 0,
+            "weapon": "other",
+            "weapon_name": "奇幻",
+            "refine": 5,
+            "er": 270
+          },
+          {
+            "char": "Chisa",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 139
+          },
+          {
+            "char": "YangYangSp",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 145
+          }
+        ],
+        "notes": "秧千穗轮椅轴\n一号位穗穗 二号位千咲 三号位秧秧\n实机跑通率高，增加了部分保底机制，但由于boss攻击模式不同，仍有可能出现问题。"
+      }
     },
     {
       "filename": "Chisa_Suisui_Yangyang__Xuanling_楽山_2.0.0.zip",
@@ -42,10 +77,45 @@
         "Suisui",
         "Yangyang: Xuanling"
       ],
-      "size": 76620,
-      "sizeFormatted": "74.82 KB",
-      "timestamp": 1790564787,
-      "modifiedAt": "2026-09-28T03:06:27.000Z"
+      "size": 76806,
+      "sizeFormatted": "75.01 KB",
+      "timestamp": 1796975538,
+      "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix",
+          "tower"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "Suisui",
+            "chain": 0,
+            "weapon": "other",
+            "weapon_name": "奇幻",
+            "refine": 5,
+            "er": 270
+          },
+          {
+            "char": "Chisa",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 139
+          },
+          {
+            "char": "YangYangSp",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 145
+          }
+        ],
+        "notes": "秧千穗2羽1苍4R轴\n实机已跑通，演示视频可以查看B站，与作者ID同名\n建议游戏环境在不开启游戏内插帧（可以开N卡插帧）的情况下，稳定在60帧及以上，且网络环境稳定。"
+      }
     }
   ]
 }

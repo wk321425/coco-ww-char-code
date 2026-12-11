@@ -23,10 +23,44 @@
         "Hiyuki",
         "Youhu"
       ],
-      "size": 9562,
-      "sizeFormatted": "9.34 KB",
-      "timestamp": 1790681023,
-      "modifiedAt": "2026-09-29T11:23:43.000Z"
+      "size": 9701,
+      "sizeFormatted": "9.47 KB",
+      "timestamp": 1796975538,
+      "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "farm4c"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "Hiyuki",
+            "chain": 4,
+            "weapon": "any",
+            "weapon_name": "",
+            "refine": null,
+            "er": null
+          },
+          {
+            "char": "Youhu",
+            "chain": 0,
+            "weapon": "any",
+            "weapon_name": "",
+            "refine": null,
+            "er": null
+          },
+          {
+            "char": "Chixia",
+            "chain": 0,
+            "weapon": "any",
+            "weapon_name": "",
+            "refine": null,
+            "er": null
+          }
+        ],
+        "notes": "4/6链绯雪单人刷4C队 \n一号位绯雪 二号位釉瑚 三号位赤霞 \n大世界boss最好手动跑过去 再开始刷 \n刷的设置里关闭使用解放共鸣"
+      }
     }
   ]
 }

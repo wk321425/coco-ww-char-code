@@ -42,10 +42,45 @@
         "Lynae",
         "Mornye"
       ],
-      "size": 92780,
-      "sizeFormatted": "90.61 KB",
-      "timestamp": 1791762759,
-      "modifiedAt": "2026-10-11T23:52:39.000Z"
+      "size": 92995,
+      "sizeFormatted": "90.82 KB",
+      "timestamp": 1796975538,
+      "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix",
+          "tower"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "Mornye",
+            "chain": 1,
+            "weapon": "other",
+            "weapon_name": "异响",
+            "refine": 5,
+            "er": 290
+          },
+          {
+            "char": "Linnai",
+            "chain": 0,
+            "weapon": "any",
+            "weapon_name": "",
+            "refine": null,
+            "er": 142
+          },
+          {
+            "char": "Aemeath",
+            "chain": 6,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 128
+          }
+        ],
+        "notes": "爱琳莫5R2椰果轴 （0链爱适用）\n\n此轴已经实机跑通，可以复现，但是实战中BOSS不同，转火次数不同，复现成功率较低，切本轴没有保底机制，如果被肘次数过多，可能会导致彻底失败，使用时请注意\n\n【优化】10/12\n1. 中途重来更方便：被打断、击飞或者转火把轴打乱了，不用重进副本，关一次自动战斗再打开，就会从启动轴第一步重新打。开关时如果琳奈在场，会直接切给莫宁起手，不会先把琳奈的 E 和 R 用掉。\n2. 循环轴琳奈重击接大招更稳：琳奈蓄力重击有两段伤害。旧版看到第一段后固定等 0.45 秒再开 R，两段挨得近的时候，R 会拖到空翻收招之后才出。现在等第二段伤害一打出来就马上开 R，大约快 0.2~0.5 秒，也不会把第二段打断。"
+      }
     },
     {
       "filename": "Aemeath_Lynae_Mornye_楽山_2.0.0.zip",
@@ -61,10 +96,45 @@
         "Lynae",
         "Mornye"
       ],
-      "size": 117696,
-      "sizeFormatted": "114.94 KB",
-      "timestamp": 1791762694,
-      "modifiedAt": "2026-10-11T23:51:34.000Z"
+      "size": 117902,
+      "sizeFormatted": "115.14 KB",
+      "timestamp": 1796975538,
+      "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix",
+          "tower"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "Mornye",
+            "chain": 1,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 290
+          },
+          {
+            "char": "Linnai",
+            "chain": 0,
+            "weapon": "any",
+            "weapon_name": "",
+            "refine": null,
+            "er": 142
+          },
+          {
+            "char": "Aemeath",
+            "chain": 6,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 128
+          }
+        ],
+        "notes": "爱琳莫5R2（1链及以上爱弥斯限定）\n实机已通过，复现难度高，转火次数多复现难度继续加大，最好分辨率在2K/1K下，保证游戏ping值稳定且不卡，游戏内插帧开关关闭可以稳定120帧及以上（可以开启N卡插帧），优化了重启流程，现在流程错误可以马上关闭自动战斗开关再开启，重置启动流程。建议宝箱开，或者大体型boss开，避免琳奈协奏能量吃不满。\n备注：共效仅为参考"
+      }
     },
     {
       "filename": "Aemeath_Lynae_Mornye_楽山_3.2.0.zip",
@@ -80,10 +150,46 @@
         "Lynae",
         "Mornye"
       ],
-      "size": 11366,
-      "sizeFormatted": "11.1 KB",
-      "timestamp": 1795516753,
-      "modifiedAt": "2026-11-24T10:39:13.000Z"
+      "size": 11567,
+      "sizeFormatted": "11.3 KB",
+      "timestamp": 1796975538,
+      "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix",
+          "tower",
+          "wastes"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "Aemeath",
+            "chain": 6,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 125
+          },
+          {
+            "char": "Linnai",
+            "chain": 0,
+            "weapon": "any",
+            "weapon_name": "",
+            "refine": null,
+            "er": 140
+          },
+          {
+            "char": "Mornye",
+            "chain": 1,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 260
+          }
+        ],
+        "notes": "爱琳莫进阶轮椅轴优化版\n实机已跑通，在原有作者的基础上进行了识别和操作上的优化，复现难度低，矩阵深塔最好小爱起手，海墟上半莫宁起手应该也是可以打的。实测一圈约48~52秒。\nv3.1.0：修复了莫宁可能R的CD未好，导致流程错误的问题\nv3.2.0：莫宁R没好不再原地等，直接空中A，途中R好了再插进去放\n提醒：画面16:9、默认键位、HUD不缩放"
+      }
     }
   ]
 }

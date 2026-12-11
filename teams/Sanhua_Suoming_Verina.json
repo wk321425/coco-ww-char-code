@@ -23,10 +23,45 @@
         "Suoming",
         "Verina"
       ],
-      "size": 36541,
-      "sizeFormatted": "35.68 KB",
-      "timestamp": 1792946069,
-      "modifiedAt": "2026-10-25T16:34:29.000Z"
+      "size": 36746,
+      "sizeFormatted": "35.88 KB",
+      "timestamp": 1796975538,
+      "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix",
+          "tower"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "Sanhua",
+            "chain": 6,
+            "weapon": "other",
+            "weapon_name": "千古",
+            "refine": 1,
+            "er": 180
+          },
+          {
+            "char": "Suoming",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 125
+          },
+          {
+            "char": "Verina",
+            "chain": 6,
+            "weapon": "other",
+            "weapon_name": "奇幻变奏",
+            "refine": 1,
+            "er": 260
+          }
+        ],
+        "notes": "锁散维轮椅轴\n适用场景：【矩阵/深塔】\n实机已跑通，复现难度低，锁瞑性能太差，站场流程过长，很容易被肘，而且只能打打走地BOSS，0链维里奈应该也可以适配，增加了相关的保底，但是没有实测。\n备注：锁瞑衔梦照世套4C首位"
+      }
     }
   ]
 }

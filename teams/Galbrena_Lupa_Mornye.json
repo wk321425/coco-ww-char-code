@@ -23,10 +23,45 @@
         "Lupa",
         "Mornye"
       ],
-      "size": 33768,
-      "sizeFormatted": "32.98 KB",
-      "timestamp": 1792197782,
-      "modifiedAt": "2026-10-17T00:43:02.000Z"
+      "size": 33945,
+      "sizeFormatted": "33.15 KB",
+      "timestamp": 1796975538,
+      "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix",
+          "tower"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "Galbrena",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 120
+          },
+          {
+            "char": "Lupa",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 125
+          },
+          {
+            "char": "Mornye",
+            "chain": 1,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 260
+          }
+        ],
+        "notes": "嘉露莫轮椅轴\n实机已跑通 复现难度低 增加了诸多嘉贝与露帕的流程保底\n建议在关闭游戏内插帧开关与开启120帧 确保游戏帧率至少大于60（可以开启N卡插帧） 关闭显示器的HDR 分辨率最好为2K/1K"
+      }
     }
   ]
 }

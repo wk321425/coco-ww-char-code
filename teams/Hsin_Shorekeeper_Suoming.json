@@ -23,10 +23,45 @@
         "Shorekeeper",
         "Suoming"
       ],
-      "size": 59592,
-      "sizeFormatted": "58.2 KB",
-      "timestamp": 1792860979,
-      "modifiedAt": "2026-10-24T16:56:19.000Z"
+      "size": 59807,
+      "sizeFormatted": "58.41 KB",
+      "timestamp": 1796975538,
+      "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix",
+          "tower"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "ShoreKeeper",
+            "chain": 2,
+            "weapon": "other",
+            "weapon_name": "奇幻变奏",
+            "refine": 5,
+            "er": 260
+          },
+          {
+            "char": "Suoming",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 130
+          },
+          {
+            "char": "Hsin",
+            "chain": 6,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 125
+          }
+        ],
+        "notes": "心锁守5R轴（2链心）\n实机已跑通，复现难度较高，比较吃怪物刷新 \n建议使用鼠标中间尽快锁定，尽快启动\n高链心尽量在后面轮次打，尽量少转火，转火越少越容易复现\n最好分辨率在2K/1K下，保证游戏ping值稳定且不卡，游戏内插帧开关关闭可以稳定120帧及以上（可以开启N卡插帧），优化了重启流程，现在流程错误可以马上关闭自动战斗开关再开启，重置启动流程。\n备注：轻云套"
+      }
     },
     {
       "filename": "Hsin_Shorekeeper_Suoming_楽山_2.0.0.zip",
@@ -42,10 +77,45 @@
         "Shorekeeper",
         "Suoming"
       ],
-      "size": 66308,
-      "sizeFormatted": "64.75 KB",
-      "timestamp": 1792946177,
-      "modifiedAt": "2026-10-25T16:36:17.000Z"
+      "size": 66501,
+      "sizeFormatted": "64.94 KB",
+      "timestamp": 1796975538,
+      "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix",
+          "tower"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "ShoreKeeper",
+            "chain": 2,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 260
+          },
+          {
+            "char": "Suoming",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 130
+          },
+          {
+            "char": "Hsin",
+            "chain": 6,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 125
+          }
+        ],
+        "notes": "心锁守轮椅轴\n实机已跑通，容错很多，复现简单\n备注：轻云/新的心套装皆可"
+      }
     },
     {
       "filename": "心锁守轮椅轴日常.zip",
