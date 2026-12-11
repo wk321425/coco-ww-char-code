@@ -7,12 +7,12 @@
     "Verina"
   ],
   "totalCodes": 1,
-  "jsonUrl": "https://okwwcharcode.ok-script.com/teams/Changli_Jinhsi_Verina.json",
+  "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Changli_Jinhsi_Verina.json",
   "codes": [
     {
       "filename": "Changli_Jinhsi_Verina_楽山_1.0.0.zip",
-      "downloadUrl": "https://okwwcharcode.ok-script.com/codes/Changli_Jinhsi_Verina_%E6%A5%BD%E5%B1%B1_1.0.0.zip",
-      "rawUrl": "https://raw.githubusercontent.com/ok-oldking/ok-ww-char-code/main/codes/Changli_Jinhsi_Verina_%E6%A5%BD%E5%B1%B1_1.0.0.zip",
+      "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Changli_Jinhsi_Verina_%E6%A5%BD%E5%B1%B1_1.0.0.zip",
+      "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Changli_Jinhsi_Verina_%E6%A5%BD%E5%B1%B1_1.0.0.zip",
       "name": "Changli_Jinhsi_Verina",
       "description": "龙凤维轮椅轴\n样本：01今汐01长离60维（精5奇幻 仅供参考）\n共效：今汐120 长离120 维里奈 260\n位置：一号位长离 二号位今汐 三号位维里奈\n实机已跑通，增加了部分保底 流程并不十分稳定 有链度可以勉强混个5000 或者打打宝箱",
       "author": "楽山",
