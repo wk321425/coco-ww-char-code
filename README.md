@@ -45,11 +45,11 @@
 
    ![第一步：选中队伍，点击导出所选队伍](doc/export.png)
 
-3. 在弹出的 **「导出队伍」** 窗口中填写（四项都要填）：
-   - **名称**：队伍名称，默认是队员的英文名（如 `Aemeath_Lynae_Mornye`）
-   - **描述**：配队手法、轴循环或说明，比如几号位放谁、要几命
-   - **作者**：你的昵称或社区 ID
-   - **版本**：初始建议为 `1.0.0`，以后更新时调大
+3. 在弹出的 **「导出队伍」** 窗口中填写（都要填，点 **「预览」** 能看到工坊里显示的样子）：
+   - **名称 / 作者 / 版本**：名称默认是队员的英文名；作者填你的昵称或社区 ID，下次导出会记住；版本初始建议 `1.0.0`，以后再导出同一队会自动加一位
+   - **队伍配置**：三张角色卡从左到右就是 1/2/3 号位（用卡片上的号位下拉互换）；每人填 **命座**、**武器**（专武 / 其他（要写武器名）/ 不限）、**精炼**、**共效**（没要求选「不要求」）；号位随意就勾 **「位置不限」**
+   - **场景**：矩阵 / 深塔 / 海墟 / 刷4C 可以多选，哪都能打选「通用」
+   - **说明**：第一行显示在工坊列表里，后面写实测情况、提醒等
 4. 点击 **「导出」**，再选一个保存位置，coco-ww 会在那里生成 `名称_作者_版本.zip`。
 
    ![第二步：填写信息并导出压缩包](doc/export_dialog.png)
@@ -137,9 +137,22 @@ Aemeath_Augusta_Baizhi_作者_1.0.0.zip
   "description": "队伍说明、输出轴循环或使用注意事项",
   "author": "你的昵称或GitHub用户名",
   "version": "1.0.0",
-  "team": "Aemeath, Augusta, Baizhi"
+  "team": "Aemeath, Augusta, Baizhi",
+  "details": {
+    "version": 1,
+    "scenes": ["matrix", "tower"],
+    "any_slot": false,
+    "members": [
+      {"char": "Aemeath", "chain": 6, "weapon": "signature", "weapon_name": "", "refine": 1, "er": 125},
+      {"char": "Augusta", "chain": 0, "weapon": "other", "weapon_name": "武器名", "refine": 5, "er": 130},
+      {"char": "Baizhi", "chain": 6, "weapon": "any", "weapon_name": "", "refine": null, "er": null}
+    ],
+    "notes": "第一行显示在工坊列表里\n实测、提醒等"
+  }
 }
 ```
+
+`details` 是 coco-ww v2.0.2 起导出窗口填的队伍配置：`members` 按 1/2/3 号位排；`scenes` 取 `matrix`（矩阵）、`tower`（深塔）、`wastes`（海墟）、`farm4c`（刷4C）、`general`（通用）；`weapon` 取 `signature`（专武）、`other`（其他，写 `weapon_name`）、`any`（不限，`refine` 为 `null`）；`er` 为 `null` 表示共效不要求；漂泊者多一个 `form`（`spectro` / `aero` / `havoc` / `electro`）。旧版导出的包没有这一项，`description` 照常是完整的说明文字。
 
 ---
 
@@ -188,7 +201,12 @@ A static repository and download catalog for Wuthering Waves character codes and
 
    ![Step 1: Export Selected](doc/export.png)
 
-3. Fill in the team name, description, author, and version (all required), click **Export (导出)** and choose a folder. coco-ww writes `name_author_version.zip` there:
+3. Fill in the name, author and version, then the team setup (everything is required; **Preview** shows how it will look in the workshop):
+   - The three character cards are slots 1/2/3 from left to right (swap them with the slot dropdown). For each character set the **chain**, **weapon** (signature / other with its name / any), **refinement** and **Energy Regen** ("No requirement" if none). Tick **Any slot order** if the order doesn't matter.
+   - **Scenes**: Matrix / Tower / Wastes / 4C farming (pick several), or General.
+   - **Notes**: the first line shows in the workshop list; add test results and reminders below it.
+
+   Click **Export (导出)** and choose a folder. coco-ww writes `name_author_version.zip` there:
 
    ![Step 2: Fill Details and Export](doc/export_dialog.png)
 
