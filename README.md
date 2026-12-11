@@ -1,6 +1,11 @@
 # 鸣潮角色配置代码仓库 (Wuthering Waves Character Codes)
 
-[English Version](#-english-documentation) | [在线浏览与下载平台](https://okwwcharcode.ok-script.com/) | [teams.json 全量接口](https://okwwcharcode.ok-script.com/teams.json)
+> **这是 OK-WW 椰果版的队伍工坊。** 椰果版「角色代码」页里的「工坊」直接读本仓库 `main` 分支的
+> [`teams.json`](https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams.json) 和 `codes/` 下的压缩包, 不经过别的站点。
+> 往 `codes/` 里放进 zip 并推送后, Actions 会自动重新生成索引, 几分钟后工坊里就能看到。
+> 本仓库 fork 自 OK-WW 上游的角色代码仓库, 里面保留了其他作者当时上传的队伍。
+
+[English Version](#-english-documentation) | [在线浏览与下载平台](https://github.com/wk321425/coco-ww-char-code) | [teams.json 全量接口](https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams.json)
 
 本项目是《鸣潮》（Wuthering Waves）角色代码与配队脚本配置的静态发布与分发仓库。所有压缩包均按配队自动分组呈现，并提供静态网页浏览、直链下载以及 JSON API 数据接口。
 
@@ -10,8 +15,8 @@
 
 - [✨ 特性亮点](#-特性亮点)
 - [🤝 如何导出与提交队伍配置 (PR 教程)](#-如何导出与提交队伍配置-pr-教程)
-  - [第一步：在开发工具中导出队伍压缩包](#第一步在开发工具中导出队伍压缩包)
-  - [第二步：在 GitHub 上传并创建 Pull Request (网页端便捷操作)](#第二步在-github-上传并创建-pull-request-网页端便捷操作)
+  - [第一步：在 coco-ww 里导出队伍压缩包](#第一步在-coco-ww-里导出队伍压缩包)
+  - [第二步：Fork 本仓库，上传后发起 Pull Request (网页端操作)](#第二步fork-本仓库上传后发起-pull-request-网页端操作)
   - [命令行 Git 提交方式 (进阶用户)](#命令行-git-提交方式-进阶用户)
 - [📦 压缩包规范与 team.json 说明](#-压缩包规范与-teamjson-说明)
 - [🌐 访问与 API 接口](#-访问与-api-接口)
@@ -31,45 +36,54 @@
 
 ## 🤝 如何导出与提交队伍配置 (PR 教程)
 
-欢迎向本项目提交新的配队配置代码！你可以直接使用 **OK-WW dev 开发工具** 配合 **GitHub 网页端** 快速提交 PR，无需复杂的命令行操作。
+欢迎向本项目提交新的配队配置代码！用 **coco-ww** 导出压缩包，再在 **GitHub 网页端** 提交 PR，不需要命令行。
 
-### 第一步：在开发工具中导出队伍压缩包
+### 第一步：在 coco-ww 里导出队伍压缩包
 
-1. 在 **OK-WW dev 开发工具** 中，选择左侧导航栏的 **「角色代码」**。
-2. 选中你要分享的队伍（例如：*爱弥斯, 奥古斯塔, 白芷*），点击左下方的 **「导出队伍」** 按钮：
+1. 打开 coco-ww，切到顶部的 **「角色代码」** 页。
+2. 在左侧队伍列表里选中你要分享的队伍，点击左下方的 **「导出所选队伍」**：
 
-   ![第一步：点击导出队伍](doc/export.png)
+   ![第一步：选中队伍，点击导出所选队伍](doc/export.png)
 
-3. 在弹出的 **「导出队伍」** 窗口中填写配置信息：
-   - **名称**：队伍名称（如 `Aemeath_Augusta_Baizhi`）
-   - **描述**：配队手法、轴循环或说明
+3. 在弹出的 **「导出队伍」** 窗口中填写（四项都要填）：
+   - **名称**：队伍名称，默认是队员的英文名（如 `Aemeath_Lynae_Mornye`）
+   - **描述**：配队手法、轴循环或说明，比如几号位放谁、要几命
    - **作者**：你的昵称或社区 ID
-   - **版本**：初始建议为 `1.0.0`
-4. 填写完毕后点击 **「导出」** 按钮，工具会自动打包并保存为一个标准的 `.zip` 压缩文件。
+   - **版本**：初始建议为 `1.0.0`，以后更新时调大
+4. 点击 **「导出」**，再选一个保存位置，coco-ww 会在那里生成 `名称_作者_版本.zip`。
 
-   ![第二步：填写信息并导出压缩包](doc/exprot2.png)
+   ![第二步：填写信息并导出压缩包](doc/export_dialog.png)
 
 ---
 
-### 第二步：在 GitHub 上传并创建 Pull Request (网页端便捷操作)
+### 第二步：Fork 本仓库，上传后发起 Pull Request (网页端操作)
 
-1. 打开本项目仓库页面，点击进入 **`codes`** 文件夹：
+> ⚠️ **不要直接在本仓库里点「Add file → Upload files」。** 没有本仓库写权限的账号会看到
+> `Uploads are disabled. File uploads require push access to this repository.`
+> 要先 Fork 一份到自己的账号下，在自己那份里上传，再发 PR。
 
-   ![第三步：进入 codes 文件夹](doc/codes.png)
+需要一个 GitHub 账号，先登录。
 
-2. 在 `codes` 目录下，点击右上角的 **「Add file」** 下拉菜单，选择 **「Upload files」**：
+1. 打开 [本仓库](https://github.com/wk321425/coco-ww-char-code)，点右上角的 **「Fork」**，下一页直接点 **「Create fork」**：
 
-   ![第四步：点击 Upload files](doc/upload.png)
+   ![第三步：点击 Fork](doc/fork.png)
 
-3. 上传与提交：
-   - 将刚刚导出的 `.zip` 文件拖拽上传至上传区域。
-   - 在下方提交区域勾选 **「Create a new branch for this commit and start a pull request」**（为此次提交创建新分支并发起 PR）。
-   - 点击绿色按钮 **「Propose changes」**。
+   以前 Fork 过的不用再 Fork：打开自己那份，先点 **「Sync fork」→「Update branch」** 同步到最新。
 
-   ![第五步：拖拽上传并点击 Propose changes](doc/create_a_pr.png)
+2. 在自己的 Fork（地址是 `github.com/<你的用户名>/coco-ww-char-code`）里进入 **`codes`** 文件夹，点右上角 **「Add file」→「Upload files」**：
 
-4. 点击 **「Create pull request」** 确认提交。
-5. 待 PR 审核合并到 `main` 分支后，GitHub Actions 会自动部署更新至 [okwwcharcode.ok-script.com](https://okwwcharcode.ok-script.com/)！
+   ![第四步：在自己的 Fork 里点 Upload files](doc/upload.png)
+
+3. 把导出的 `.zip` 拖进上传区域，下面保持 **「Commit directly to the main branch」**，点击 **「Commit changes」**：
+
+   ![第五步：拖入压缩包并提交](doc/commit.png)
+
+4. 回到自己 Fork 的首页，点击 **「Contribute」→「Open pull request」**：
+
+   ![第六步：点击 Contribute 发起 PR](doc/contribute.png)
+
+5. 确认页面上方的 **base repository** 是 `wk321425/coco-ww-char-code`、**base** 是 `main`，点击 **「Create pull request」**。
+6. PR 合并后，GitHub Actions 会自动重新生成索引，几分钟后 coco-ww 的「工坊」里就能看到你的队伍。
 
 ---
 
@@ -78,15 +92,16 @@
 如果你习惯使用 Git 命令行：
 
 ```bash
+# 0. 先在网页上 Fork 本仓库(见上面第二步第 1 条)
 # 1. 克隆你 Fork 的仓库
-git clone https://github.com/<你的用户名>/ok-ww-char-code.git
-cd ok-ww-char-code
+git clone https://github.com/<你的用户名>/coco-ww-char-code.git
+cd coco-ww-char-code
 
 # 2. 创建并切换新分支
 git checkout -b add-my-team-code
 
 # 3. 将导出的 .zip 文件放入 codes/ 目录
-# codes/Aemeath_Augusta_Baizhi_11_1.0.0.zip
+# codes/Aemeath_Augusta_Baizhi_作者_1.0.0.zip
 
 # 4. （可选）本地构建验证
 npm install
@@ -104,10 +119,10 @@ git push origin add-my-team-code
 
 ## 📦 压缩包规范与 team.json 说明
 
-开发工具导出的 `.zip` 文件根目录下包含 `team.json` 与各角色的 Python 脚本：
+coco-ww 导出的 `.zip` 文件根目录下包含 `team.json` 与各角色的 Python 脚本：
 
 ```text
-Aemeath_Augusta_Baizhi_11_1.0.0.zip
+Aemeath_Augusta_Baizhi_作者_1.0.0.zip
 ├── team.json        # 队伍元数据配置文件
 ├── Aemeath.py       # 角色脚本
 ├── Augusta.py       # 角色脚本
@@ -132,10 +147,10 @@ Aemeath_Augusta_Baizhi_11_1.0.0.zip
 
 | 资源 | 访问地址 | 说明 |
 | :--- | :--- | :--- |
-| **在线静态展示页** | [okwwcharcode.ok-script.com](https://okwwcharcode.ok-script.com/) | 包含搜索、筛选与下载的前端页面 |
-| **全量队伍配置接口** | `https://okwwcharcode.ok-script.com/teams.json` | 包含所有队伍、角色及下载直链汇总 |
-| **单队伍配置接口** | `https://okwwcharcode.ok-script.com/teams/<队伍名>.json` | 单个队伍的详细元数据及版本下载列表 |
-| **ZIP 文件直链** | `https://okwwcharcode.ok-script.com/codes/<文件名>.zip` | 压缩包直接下载链接 |
+| **在线静态展示页** | [wk321425/coco-ww-char-code](https://github.com/wk321425/coco-ww-char-code) | 包含搜索、筛选与下载的前端页面 |
+| **全量队伍配置接口** | `https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams.json` | 包含所有队伍、角色及下载直链汇总 |
+| **单队伍配置接口** | `https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/<队伍名>.json` | 单个队伍的详细元数据及版本下载列表 |
+| **ZIP 文件直链** | `https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/<文件名>.zip` | 压缩包直接下载链接 |
 
 ---
 
@@ -160,46 +175,53 @@ A static repository and download catalog for Wuthering Waves character codes and
 ### Features
 - **Auto Parsing & Grouping**: Automatically parses `team.json` within zip files inside `codes/` and groups them by team.
 - **Dedicated Team APIs**: Generates individual `teams/<team_name>.json` APIs and a root aggregated `teams.json`.
-- **Automated CI/CD**: Automatically builds and deploys to GitHub Pages (`okwwcharcode.ok-script.com`) on PR merges.
+- **Automated CI/CD**: Automatically builds and deploys to GitHub Pages (`github.com/wk321425/coco-ww-char-code`) on PR merges.
 - **Deterministic Builds**: Uses Git commit timestamps to ensure idempotent builds and prevent merge conflicts.
 
 ---
 
 ### How to Export and Submit a PR (Step-by-Step)
 
-#### Step 1: Export Zip from OK-WW dev tool
-1. Open the **OK-WW dev** developer tool, select **Character Code (角色代码)** on the left menu.
-2. Select your team and click the **Export Team (导出队伍)** button:
+#### Step 1: Export Zip from coco-ww
+1. Open coco-ww and go to the **Character Code (角色代码)** page at the top.
+2. Select your team in the list on the left and click **Export Selected (导出所选队伍)**:
 
-   ![Step 1: Export Team](doc/export.png)
+   ![Step 1: Export Selected](doc/export.png)
 
-3. Fill in the team name, description, author, and version, then click **Export (导出)**:
+3. Fill in the team name, description, author, and version (all required), click **Export (导出)** and choose a folder. coco-ww writes `name_author_version.zip` there:
 
-   ![Step 2: Fill Details and Export](doc/exprot2.png)
+   ![Step 2: Fill Details and Export](doc/export_dialog.png)
 
 ---
 
-#### Step 2: Upload to GitHub & Open PR (Web UI)
-1. Go to this GitHub repository and navigate into the **`codes`** directory:
+#### Step 2: Fork, Upload & Open PR (Web UI)
+> ⚠️ **Do not use "Add file → Upload files" in this repository directly.** Without push access GitHub shows
+> `Uploads are disabled. File uploads require push access to this repository.`
+> Fork the repository first, upload to your fork, then open a pull request.
 
-   ![Step 3: Open codes folder](doc/codes.png)
+1. Sign in to GitHub, open [this repository](https://github.com/wk321425/coco-ww-char-code), click **Fork** and then **Create fork**. If you forked before, open your fork and click **Sync fork → Update branch** instead:
 
-2. Click **Add file** -> **Upload files**:
+   ![Step 3: Fork](doc/fork.png)
 
-   ![Step 4: Click Upload files](doc/upload.png)
+2. In your fork (`github.com/<your-name>/coco-ww-char-code`), open the **`codes`** folder and click **Add file → Upload files**:
 
-3. Drag & drop your exported `.zip` file into the upload area.
-4. Select **"Create a new branch for this commit and start a pull request"** and click **Propose changes**:
+   ![Step 4: Upload files in your fork](doc/upload.png)
 
-   ![Step 5: Drag & drop zip and Propose changes](doc/create_a_pr.png)
+3. Drag & drop your `.zip`, keep **Commit directly to the main branch**, and click **Commit changes**:
 
-5. Click **Create pull request** to submit. Once merged, GitHub Actions will automatically rebuild and deploy to [okwwcharcode.ok-script.com](https://okwwcharcode.ok-script.com/).
+   ![Step 5: Commit the zip](doc/commit.png)
+
+4. Back on your fork's main page, click **Contribute → Open pull request**:
+
+   ![Step 6: Contribute](doc/contribute.png)
+
+5. Make sure the **base repository** is `wk321425/coco-ww-char-code` and **base** is `main`, then click **Create pull request**. Once merged, GitHub Actions rebuilds the index and the team shows up in the coco-ww workshop within minutes.
 
 ---
 
 ### API Endpoints
 
-- **Web Portal**: [https://okwwcharcode.ok-script.com/](https://okwwcharcode.ok-script.com/)
-- **All Teams Index**: `https://okwwcharcode.ok-script.com/teams.json`
-- **Individual Team API**: `https://okwwcharcode.ok-script.com/teams/<team_slug>.json`
-- **Direct ZIP Download**: `https://okwwcharcode.ok-script.com/codes/<filename>.zip`
+- **Web Portal**: [https://github.com/wk321425/coco-ww-char-code](https://github.com/wk321425/coco-ww-char-code)
+- **All Teams Index**: `https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams.json`
+- **Individual Team API**: `https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/<team_slug>.json`
+- **Direct ZIP Download**: `https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/<filename>.zip`

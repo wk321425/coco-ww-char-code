@@ -8,10 +8,12 @@ const CODES_DIR = path.join(ROOT_DIR, 'codes');
 const TEAMS_DIR = path.join(ROOT_DIR, 'teams');
 const TEAMS_JSON_PATH = path.join(ROOT_DIR, 'teams.json');
 const INDEX_HTML_PATH = path.join(ROOT_DIR, 'index.html');
-const CNAME_PATH = path.join(ROOT_DIR, 'CNAME');
 
-const BASE_DOMAIN = 'okwwcharcode.ok-script.com';
-const BASE_URL = `https://${BASE_DOMAIN}`;
+// OK-WW 椰果版的工坊: 不挂自定义域名, 索引和压缩包都直接走仓库的 raw 地址。
+const REPO = 'wk321425/coco-ww-char-code';
+const BRANCH = 'main';
+const REPO_URL = `https://github.com/${REPO}`;
+const BASE_URL = `https://raw.githubusercontent.com/${REPO}/${BRANCH}`;
 
 function getGitCommitTimestamp(filePath) {
   try {
@@ -66,7 +68,7 @@ function getGithubRepo() {
   } catch {
     // fallback
   }
-  return 'ok-oldking/ok-ww-char-code';
+  return REPO;
 }
 
 function parseZipFiles() {
@@ -121,7 +123,7 @@ function parseZipFiles() {
       filename: file,
       downloadUrl: `${BASE_URL}/codes/${encodedFileName}`,
       relativePath: `codes/${encodedFileName}`,
-      rawUrl: `https://raw.githubusercontent.com/${getGithubRepo()}/main/codes/${encodedFileName}`,
+      rawUrl: `https://raw.githubusercontent.com/${getGithubRepo()}/${BRANCH}/codes/${encodedFileName}`,
       name,
       author,
       version,
@@ -174,7 +176,7 @@ function generateHtml(teamsGrouped, allItems, repoName) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Wuthering Waves Character Codes Repository</title>
   <meta name="description" content="Download and browse character codes and team configurations for Wuthering Waves. Grouped by team with direct zip downloads and JSON APIs.">
-  <link rel="canonical" href="${BASE_URL}/">
+  <link rel="canonical" href="${REPO_URL}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -696,7 +698,7 @@ function generateHtml(teamsGrouped, allItems, repoName) {
         <div>
           <h1 class="brand-title">
             Wuthering Waves Codes
-            <span class="badge-domain">${BASE_DOMAIN}</span>
+            <span class="badge-domain">${REPO}</span>
           </h1>
           <p class="brand-desc">
             Static repository for Wuthering Waves character codes and team compositions. Browse packages, download zip bundles, and access JSON APIs.
@@ -725,7 +727,7 @@ function generateHtml(teamsGrouped, allItems, repoName) {
         <div class="stat-label">Total Code Archives</div>
       </div>
       <div class="stat-card">
-        <div class="stat-value">${BASE_DOMAIN}</div>
+        <div class="stat-value">${REPO}</div>
         <div class="stat-label">Pages Endpoint</div>
       </div>
     </div>
@@ -886,9 +888,12 @@ function main() {
   const rawItems = parseZipFiles();
   const groupedTeams = groupDataByTeam(rawItems);
 
-  // 1. Ensure CNAME exists
-  fs.writeFileSync(CNAME_PATH, `${BASE_DOMAIN}\n`, 'utf8');
-  console.log(`[OK] Configured CNAME: ${BASE_DOMAIN}`);
+  // 1. No custom domain: a CNAME left over from the upstream repository must not be published.
+  const staleCname = path.join(ROOT_DIR, 'CNAME');
+  if (fs.existsSync(staleCname)) {
+    fs.unlinkSync(staleCname);
+    console.log('[OK] Removed stale CNAME');
+  }
 
   // 2. Ensure teams directory exists and clean old files
   if (fs.existsSync(TEAMS_DIR)) {
