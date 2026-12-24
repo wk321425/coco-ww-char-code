@@ -2,8 +2,8 @@
   "repository": "wk321425/coco-ww-char-code",
   "pageUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main",
   "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams.json",
-  "totalTeams": 55,
-  "totalCodes": 79,
+  "totalTeams": 56,
+  "totalCodes": 80,
   "teams": [
     {
       "team": "Baizhi, Phrolova, Verina",
@@ -2183,6 +2183,73 @@
               }
             ],
             "notes": "嘉仇守轮椅轴\n实机已跑通 复现难度视BOSS而定 队伍容易被肘 选择开局boss时请多加斟酌\n备注：轻云套；共效仅供参考"
+          }
+        }
+      ]
+    },
+    {
+      "team": "Hiyuki, Jianxin, Suisui",
+      "slug": "Hiyuki_Jianxin_Suisui",
+      "members": [
+        "Hiyuki",
+        "Jianxin",
+        "Suisui"
+      ],
+      "totalCodes": 1,
+      "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Hiyuki_Jianxin_Suisui.json",
+      "codes": [
+        {
+          "filename": "Hiyuki_Jianxin_Suisui_日不够帝国_2.4.9.zip",
+          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Hiyuki_Jianxin_Suisui_%E6%97%A5%E4%B8%8D%E5%A4%9F%E5%B8%9D%E5%9B%BD_2.4.9.zip",
+          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Hiyuki_Jianxin_Suisui_%E6%97%A5%E4%B8%8D%E5%A4%9F%E5%B8%9D%E5%9B%BD_2.4.9.zip",
+          "name": "Hiyuki_Jianxin_Suisui",
+          "description": "理论上是启动轴5居，循环轴4居，被肘击会少居合。\n场景：矩阵/深塔\n样本：31绯雪 20鉴心 00穗穗\n位置：1号位绯雪 2号位鉴心 3号位穗穗\n共效：绯雪125 鉴心184 穗穗265\n武器：鉴心 呼啸重音 5精 / 穗穗 奇幻变奏 1精\n强烈谴责无归谬误和辛吉勒姆\n目前只试了深塔中1的大卡,中4的无归谬误、辛吉勒姆。编队按绯鉴穗，然后建议穗穗首发；\n\n绯鉴穗（绯雪·主C / 鉴心 / 穗穗），持宏：绯雪（三人的 do_perform 都转 drive）；16:9、默认键位（左键普攻 / 右键闪避 / E / Q / R / F 处决），适用矩阵、深塔。\n      启动轴：穗穗首发，长按 A 至 E 高亮 → 醒春潮升空，升空后持续点 E 直到落地 → Q → A1 A2 A3 → A3 转圈时切鉴心 R → 秒切回穗穗接 A4，A4 出伤后开 R → 变奏鉴心 E → 秒切绯雪 A2 A3 → 切回鉴心 E + Z 清空回路，协奏满接 Q 变奏绯雪 → 长按 A 至 R1 解锁 → Q → R1 → 3A 后按 F 提示分支：\n· 有F：闪 → 3A → 长按 E 等 A 键蓝光进居合 → 空中居合两刀 → 点 E 落地 → 3A → F 处决 → A3 → 闪 → 地面居合三刀 → 长按重击 0.5s 预输入 → 持续点 R 到收刀演出；\n· 无F：重击 → 3A → 重击 → 长按 E 等蓝光 → 空中居合两刀 → 点 E 落地 → 3A → 闪 → 地面居合两刀 → 长按重击预输入 → 持续点 R 到收刀演出。\n      循环轴：变奏穗穗起手（E → Q → A1 A2 A3，A3 转圈切鉴心 R → 秒切回穗穗 A4 → 出伤开 R → 变奏鉴心 E → 秒切绯雪 A2 A3 → 切回鉴心 E + Z → 协奏满 Q 变奏绯雪 → 长按 A 至 R1 → Q → R1 → 3A 判 F），后续与启动轴一致；有无F都会走，地面居合固定两刀。\n2.4.9：修复了有时吃不到烟岚的bug\n提醒：画面 16:9、默认键位、HUD 不缩放；实机出问题先按 F8 再关自动战斗；\n      备注：绯雪3链1专武 / 鉴心2命5阶呼啸重音 / 穗穗0链1阶奇幻变奏，配置里共效为个人配置，更低的没试过，仅做参考；",
+          "author": "日不够帝国",
+          "version": "2.4.10",
+          "team": "Hiyuki, Jianxin, Suisui",
+          "members": [
+            "Hiyuki",
+            "Jianxin",
+            "Suisui"
+          ],
+          "size": 80894,
+          "sizeFormatted": "79 KB",
+          "timestamp": 1798088189,
+          "modifiedAt": "2026-12-24T04:56:29.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Hiyuki",
+                "chain": 3,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 125
+              },
+              {
+                "char": "Jianxin",
+                "chain": 2,
+                "weapon": "other",
+                "weapon_name": "呼啸重音",
+                "refine": 5,
+                "er": 184
+              },
+              {
+                "char": "Suisui",
+                "chain": 0,
+                "weapon": "other",
+                "weapon_name": "奇幻变奏",
+                "refine": 1,
+                "er": 265
+              }
+            ],
+            "notes": "理论上是启动轴5居，循环轴4居，被肘击会少居合。\n强烈谴责无归谬误和辛吉勒姆\n目前只试了深塔中1的大卡,中4的无归谬误、辛吉勒姆。编队按绯鉴穗，然后建议穗穗首发；\n\n绯鉴穗（绯雪·主C / 鉴心 / 穗穗），持宏：绯雪（三人的 do_perform 都转 drive）；16:9、默认键位（左键普攻 / 右键闪避 / E / Q / R / F 处决），适用矩阵、深塔。\n      启动轴：穗穗首发，长按 A 至 E 高亮 → 醒春潮升空，升空后持续点 E 直到落地 → Q → A1 A2 A3 → A3 转圈时切鉴心 R → 秒切回穗穗接 A4，A4 出伤后开 R → 变奏鉴心 E → 秒切绯雪 A2 A3 → 切回鉴心 E + Z 清空回路，协奏满接 Q 变奏绯雪 → 长按 A 至 R1 解锁 → Q → R1 → 3A 后按 F 提示分支：\n· 有F：闪 → 3A → 长按 E 等 A 键蓝光进居合 → 空中居合两刀 → 点 E 落地 → 3A → F 处决 → A3 → 闪 → 地面居合三刀 → 长按重击 0.5s 预输入 → 持续点 R 到收刀演出；\n· 无F：重击 → 3A → 重击 → 长按 E 等蓝光 → 空中居合两刀 → 点 E 落地 → 3A → 闪 → 地面居合两刀 → 长按重击预输入 → 持续点 R 到收刀演出。\n      循环轴：变奏穗穗起手（E → Q → A1 A2 A3，A3 转圈切鉴心 R → 秒切回穗穗 A4 → 出伤开 R → 变奏鉴心 E → 秒切绯雪 A2 A3 → 切回鉴心 E + Z → 协奏满 Q 变奏绯雪 → 长按 A 至 R1 → Q → R1 → 3A 判 F），后续与启动轴一致；有无F都会走，地面居合固定两刀。\n2.4.9：修复了有时吃不到烟岚的bug\n提醒：画面 16:9、默认键位、HUD 不缩放；实机出问题先按 F8 再关自动战斗；\n      备注：绯雪3链1专武 / 鉴心2命5阶呼啸重音 / 穗穗0链1阶奇幻变奏，配置里共效为个人配置，更低的没试过，仅做参考；"
           }
         }
       ]
