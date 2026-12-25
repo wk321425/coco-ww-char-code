@@ -2,8 +2,8 @@
   "repository": "wk321425/coco-ww-char-code",
   "pageUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main",
   "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams.json",
-  "totalTeams": 56,
-  "totalCodes": 80,
+  "totalTeams": 57,
+  "totalCodes": 81,
   "teams": [
     {
       "team": "Baizhi, Phrolova, Verina",
@@ -1659,6 +1659,74 @@
           "sizeFormatted": "47.87 KB",
           "timestamp": 1792062711,
           "modifiedAt": "2026-10-15T11:11:51.000Z"
+        }
+      ]
+    },
+    {
+      "team": "Chisa, Hiyuki, Suisui",
+      "slug": "Chisa_Hiyuki_Suisui",
+      "members": [
+        "Chisa",
+        "Hiyuki",
+        "Suisui"
+      ],
+      "totalCodes": 1,
+      "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Chisa_Hiyuki_Suisui.json",
+      "codes": [
+        {
+          "filename": "Chisa_Hiyuki_Suisui_尺素_1.0.0.zip",
+          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Chisa_Hiyuki_Suisui_%E5%B0%BA%E7%B4%A0_1.0.0.zip",
+          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Chisa_Hiyuki_Suisui_%E5%B0%BA%E7%B4%A0_1.0.0.zip",
+          "name": "Chisa_Hiyuki_Suisui",
+          "description": "绯千穗平均4r16居轴，5r20居最理想也最难实现，通常应该是4r16居或者4r12居，共效实测绯雪134，千咲149，穗穗265，实际上绯雪大概120就够了，千咲130左右\n场景：矩阵/深塔/海墟\n样本：00穗穗 00千咲 01绯雪\n位置：1号位穗穗 2号位千咲 3号位绯雪\n共效：穗穗265 千咲140 绯雪130\n武器：穗穗 奇幻变奏 1精",
+          "author": "尺素",
+          "version": "1.0.0",
+          "team": "Chisa, Hiyuki, Suisui",
+          "members": [
+            "Chisa",
+            "Hiyuki",
+            "Suisui"
+          ],
+          "size": 43054,
+          "sizeFormatted": "42.04 KB",
+          "timestamp": 1798162637,
+          "modifiedAt": "2026-12-25T01:37:17.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower",
+              "wastes"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Suisui",
+                "chain": 0,
+                "weapon": "other",
+                "weapon_name": "奇幻变奏",
+                "refine": 1,
+                "er": 265
+              },
+              {
+                "char": "Chisa",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 140
+              },
+              {
+                "char": "Hiyuki",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 130
+              }
+            ],
+            "notes": "绯千穗平均4r16居轴，5r20居最理想也最难实现，通常应该是4r16居或者4r12居，共效实测绯雪134，千咲149，穗穗265，实际上绯雪大概120就够了，千咲130左右"
+          }
         }
       ]
     },
@@ -3785,23 +3853,59 @@
       "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Qiuyuan_Sigrika_Verina.json",
       "codes": [
         {
-          "filename": "Qiuyuan_Verina_Sigrika_尺素_1.0.0.zip",
-          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Qiuyuan_Verina_Sigrika_%E5%B0%BA%E7%B4%A0_1.0.0.zip",
-          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Qiuyuan_Verina_Sigrika_%E5%B0%BA%E7%B4%A0_1.0.0.zip",
+          "filename": "Qiuyuan_Verina_Sigrika_尺素_1.1.1.zip",
+          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Qiuyuan_Verina_Sigrika_%E5%B0%BA%E7%B4%A0_1.1.1.zip",
+          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Qiuyuan_Verina_Sigrika_%E5%B0%BA%E7%B4%A0_1.1.1.zip",
           "name": "Qiuyuan_Verina_Sigrika",
-          "description": "1.全角色0链就可以，维里奈有2链更好，没有2链也是可以循环的\n2.仇远共鸣效率最低125以上，西格莉卡140以上，维里奈至少180以上\n3.角色执行一号位维里奈\n4.需要开启自动切换治疗位\n5.维里奈最好带精1以上奇幻变奏，不然可能轴中存在协奏能量打不满的情况\n6.【低容错队伍】这个队伍能打海墟（下半）和深塔，日常也可以使用，不过没有大招启动打的会慢一点，最适合打矩阵的宝箱怪，被肘多下的话可能会导致循环跟不上，而且西格莉卡的输出性能对空较差，所以矩阵需要人盯着，约等于半自动，理想情况这是打桩五日灵五R轴",
+          "description": "西仇维五日灵轮椅轴\n场景：矩阵/深塔/海墟\n样本：00西格莉卡 00仇远 20维里奈\n位置：不限\n共效：西格莉卡150 仇远125 维里奈180\n武器：维里奈 奇幻变奏精一 1精\n1.全角色0链就可以，维里奈有2链更好，没有2链也是可以循环的\n2.仇远共鸣效率最低125以上，西格莉卡140以上，维里奈至少180以上\n3.角色不限位置大概\n4.需要开启自动切换治疗位\n5.维里奈最好带精1以上奇幻变奏，不然可能轴中存在协奏能量打不满的情况\n6.【低容错队伍】这个队伍能打海墟（下半）和深塔，日常也可以使用，不过没有大招启动打的会慢一点，最适合打矩阵的宝箱怪，被肘多下的话可能会导致循环跟不上，而且西格莉卡的输出性能对空较差，所以矩阵需要人盯着，约等于半自动，理想情况这是打桩五日灵五R轴",
           "author": "尺素",
-          "version": "1.0.0",
+          "version": "1.1.1",
           "team": "Qiuyuan, Sigrika, Verina",
           "members": [
             "Qiuyuan",
             "Sigrika",
             "Verina"
           ],
-          "size": 13548,
-          "sizeFormatted": "13.23 KB",
-          "timestamp": 1791900568,
-          "modifiedAt": "2026-10-13T14:09:28.000Z"
+          "size": 41355,
+          "sizeFormatted": "40.39 KB",
+          "timestamp": 1798162637,
+          "modifiedAt": "2026-12-25T01:37:17.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower",
+              "wastes"
+            ],
+            "any_slot": true,
+            "members": [
+              {
+                "char": "Xigelika",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 150
+              },
+              {
+                "char": "Qiuyuan",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 125
+              },
+              {
+                "char": "Verina",
+                "chain": 2,
+                "weapon": "other",
+                "weapon_name": "奇幻变奏精一",
+                "refine": 1,
+                "er": 180
+              }
+            ],
+            "notes": "西仇维五日灵轮椅轴\n1.全角色0链就可以，维里奈有2链更好，没有2链也是可以循环的\n2.仇远共鸣效率最低125以上，西格莉卡140以上，维里奈至少180以上\n3.角色不限位置大概\n4.需要开启自动切换治疗位\n5.维里奈最好带精1以上奇幻变奏，不然可能轴中存在协奏能量打不满的情况\n6.【低容错队伍】这个队伍能打海墟（下半）和深塔，日常也可以使用，不过没有大招启动打的会慢一点，最适合打矩阵的宝箱怪，被肘多下的话可能会导致循环跟不上，而且西格莉卡的输出性能对空较差，所以矩阵需要人盯着，约等于半自动，理想情况这是打桩五日灵五R轴"
+          }
         }
       ]
     },

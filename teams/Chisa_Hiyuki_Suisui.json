@@ -1,0 +1,68 @@
+{
+  "team": "Chisa, Hiyuki, Suisui",
+  "slug": "Chisa_Hiyuki_Suisui",
+  "members": [
+    "Chisa",
+    "Hiyuki",
+    "Suisui"
+  ],
+  "totalCodes": 1,
+  "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Chisa_Hiyuki_Suisui.json",
+  "codes": [
+    {
+      "filename": "Chisa_Hiyuki_Suisui_尺素_1.0.0.zip",
+      "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Chisa_Hiyuki_Suisui_%E5%B0%BA%E7%B4%A0_1.0.0.zip",
+      "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Chisa_Hiyuki_Suisui_%E5%B0%BA%E7%B4%A0_1.0.0.zip",
+      "name": "Chisa_Hiyuki_Suisui",
+      "description": "绯千穗平均4r16居轴，5r20居最理想也最难实现，通常应该是4r16居或者4r12居，共效实测绯雪134，千咲149，穗穗265，实际上绯雪大概120就够了，千咲130左右\n场景：矩阵/深塔/海墟\n样本：00穗穗 00千咲 01绯雪\n位置：1号位穗穗 2号位千咲 3号位绯雪\n共效：穗穗265 千咲140 绯雪130\n武器：穗穗 奇幻变奏 1精",
+      "author": "尺素",
+      "version": "1.0.0",
+      "team": "Chisa, Hiyuki, Suisui",
+      "members": [
+        "Chisa",
+        "Hiyuki",
+        "Suisui"
+      ],
+      "size": 43054,
+      "sizeFormatted": "42.04 KB",
+      "timestamp": 1798162637,
+      "modifiedAt": "2026-12-25T01:37:17.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix",
+          "tower",
+          "wastes"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "Suisui",
+            "chain": 0,
+            "weapon": "other",
+            "weapon_name": "奇幻变奏",
+            "refine": 1,
+            "er": 265
+          },
+          {
+            "char": "Chisa",
+            "chain": 0,
+            "weapon": "any",
+            "weapon_name": "",
+            "refine": null,
+            "er": 140
+          },
+          {
+            "char": "Hiyuki",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 130
+          }
+        ],
+        "notes": "绯千穗平均4r16居轴，5r20居最理想也最难实现，通常应该是4r16居或者4r12居，共效实测绯雪134，千咲149，穗穗265，实际上绯雪大概120就够了，千咲130左右"
+      }
+    }
+  ]
+}
