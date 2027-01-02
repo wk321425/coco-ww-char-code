@@ -3,7 +3,7 @@
   "pageUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main",
   "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams.json",
   "totalTeams": 60,
-  "totalCodes": 91,
+  "totalCodes": 92,
   "teams": [
     {
       "team": "Baizhi, Phrolova, Verina",
@@ -3286,9 +3286,64 @@
         "Shorekeeper",
         "Suoming"
       ],
-      "totalCodes": 5,
+      "totalCodes": 6,
       "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Hsin_Shorekeeper_Suoming.json",
       "codes": [
+        {
+          "filename": "Hsin_Shorekeeper_Suoming_楽山&笑嘻Biss_2.0.2.zip",
+          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Hsin_Shorekeeper_Suoming_%E6%A5%BD%E5%B1%B1%26%E7%AC%91%E5%98%BBBiss_2.0.2.zip",
+          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Hsin_Shorekeeper_Suoming_%E6%A5%BD%E5%B1%B1%26%E7%AC%91%E5%98%BBBiss_2.0.2.zip",
+          "name": "Hsin_Shorekeeper_Suoming",
+          "description": "0链心锁守海墟上半5R轴\n场景：海墟\n定位：海墟上半\n样本：01守岸人 00锁暝 01心\n位置：不限\n共效：守岸人260 锁暝136 心128\n队伍开局会自动切心开始战斗，但是建议还是手动选择心开局以节约时间。\n锁暝需要带新套装（轻云暂不支持），心锁共效越高越好，配置仅为本人测试配置，此共效下心首轮R2能量还是不够需要补EA，锁暝首轮大可能需要补A。",
+          "author": "楽山&笑嘻Biss",
+          "version": "2.0.2",
+          "team": "Hsin, Shorekeeper, Suoming",
+          "members": [
+            "Hsin",
+            "Shorekeeper",
+            "Suoming"
+          ],
+          "size": 74996,
+          "sizeFormatted": "73.24 KB",
+          "timestamp": 1798895347,
+          "modifiedAt": "2027-01-02T13:09:07.000Z",
+          "style": "wastes_upper",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "wastes"
+            ],
+            "style": "wastes_upper",
+            "any_slot": true,
+            "members": [
+              {
+                "char": "ShoreKeeper",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 260
+              },
+              {
+                "char": "Suoming",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 136
+              },
+              {
+                "char": "Hsin",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 128
+              }
+            ],
+            "notes": "0链心锁守海墟上半5R轴\n队伍开局会自动切心开始战斗，但是建议还是手动选择心开局以节约时间。\n锁暝需要带新套装（轻云暂不支持），心锁共效越高越好，配置仅为本人测试配置，此共效下心首轮R2能量还是不够需要补EA，锁暝首轮大可能需要补A。"
+          }
+        },
         {
           "filename": "Hsin_Shorekeeper_Suoming_楽山_1.0.0.zip",
           "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Hsin_Shorekeeper_Suoming_%E6%A5%BD%E5%B1%B1_1.0.0.zip",
