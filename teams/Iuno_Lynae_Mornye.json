@@ -10,29 +10,30 @@
   "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Iuno_Lynae_Mornye.json",
   "codes": [
     {
-      "filename": "月琳莫·稳定4R_Tomoyo_1.0.0.zip",
-      "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E6%9C%88%E7%90%B3%E8%8E%AB%C2%B7%E7%A8%B3%E5%AE%9A4R_Tomoyo_1.0.0.zip",
-      "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E6%9C%88%E7%90%B3%E8%8E%AB%C2%B7%E7%A8%B3%E5%AE%9A4R_Tomoyo_1.0.0.zip",
+      "filename": "月琳莫·稳定4R_Tomoyo_1.0.1.zip",
+      "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E6%9C%88%E7%90%B3%E8%8E%AB%C2%B7%E7%A8%B3%E5%AE%9A4R_Tomoyo_1.0.1.zip",
+      "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E6%9C%88%E7%90%B3%E8%8E%AB%C2%B7%E7%A8%B3%E5%AE%9A4R_Tomoyo_1.0.1.zip",
       "name": "月琳莫·稳定4R",
-      "description": "120 秒矩阵｜莫宁起手，目标 4 次反演、4R、8 弓 E、4 满月。\n1 尤诺 / 2 琳奈 / 3 莫宁。开场先切 3。莫宁空中反演后交接，琳奈延奏直传尤诺；每轮两次弓 E，满月收尾。共效按能正常循环配置。\n适用 CocoWW 椰果版 4.0.16 / 4.0.17，16:9、默认键位和界面缩放。开自动战斗、共鸣解放、按 F 开始战斗（等待 0.30 秒）；队伍站稳后手动按一次 F。不要同时运行自动矩阵或其他战斗脚本。\n原型一局 9144 分，第 4 次满月后余 4.91 秒。转火、受击或协奏不足会拉长循环，第二轮有增益超窗风险。\n「稳定」指优先保变奏和关键招式，不保证每局 4R、满增益或固定分数。投稿版内置倒计时模板，使用椰果版原生 F 入口，不含重开工具；普通版仅离线验证。配装是实测参考，并非最低要求。\n轮转参考 WuWaLab #890（Atyro）、#451（JekaY）；识图和辅助逻辑参考楽山「日月守」「爱琳莫」「秧千穗」、天煞「月琳维」。",
+      "description": "莫宁起手，4R、8弓E、4满月。\n0链莫宁先打空中反演，琳奈延奏直传尤诺。\n矩阵R1实测010000，原型9144分。",
       "author": "Tomoyo",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "team": "Iuno, Lynae, Mornye",
       "members": [
         "Iuno",
         "Lynae",
         "Mornye"
       ],
-      "size": 25412,
-      "sizeFormatted": "24.82 KB",
-      "timestamp": 1798794507,
-      "modifiedAt": "2027-01-01T09:08:27.000Z",
-      "style": "advanced",
+      "size": 24963,
+      "sizeFormatted": "24.38 KB",
+      "timestamp": 1798895356,
+      "modifiedAt": "2027-01-02T13:09:16.000Z",
+      "style": "wheelchair",
       "details": {
         "version": 1,
-        "style": "advanced",
+        "style": "wheelchair",
         "scenes": [
-          "matrix"
+          "matrix",
+          "tower"
         ],
         "any_slot": false,
         "members": [
@@ -61,7 +62,7 @@
             "er": null
           }
         ],
-        "notes": "120 秒矩阵｜莫宁起手，目标 4 次反演、4R、8 弓 E、4 满月。\n1 尤诺 / 2 琳奈 / 3 莫宁。开场先切 3。莫宁空中反演后交接，琳奈延奏直传尤诺；每轮两次弓 E，满月收尾。共效按能正常循环配置。\n适用 CocoWW 椰果版 4.0.16 / 4.0.17，16:9、默认键位和界面缩放。开自动战斗、共鸣解放、按 F 开始战斗（等待 0.30 秒）；队伍站稳后手动按一次 F。不要同时运行自动矩阵或其他战斗脚本。\n原型一局 9144 分，第 4 次满月后余 4.91 秒。转火、受击或协奏不足会拉长循环，第二轮有增益超窗风险。\n「稳定」指优先保变奏和关键招式，不保证每局 4R、满增益或固定分数。投稿版内置倒计时模板，使用椰果版原生 F 入口，不含重开工具；普通版仅离线验证。配装是实测参考，并非最低要求。\n轮转参考 WuWaLab #890（Atyro）、#451（JekaY）；识图和辅助逻辑参考楽山「日月守」「爱琳莫」「秧千穗」、天煞「月琳维」。"
+        "notes": "莫宁起手，4R、8弓E、4满月。\n0链莫宁先打空中反演，琳奈延奏直传尤诺。\n矩阵R1实测010000，原型9144分。"
       }
     }
   ]

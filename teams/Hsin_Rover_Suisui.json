@@ -66,29 +66,30 @@
       }
     },
     {
-      "filename": "心雷穗·稳定4R_Tomoyo_1.0.0.zip",
-      "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E5%BF%83%E9%9B%B7%E7%A9%97%C2%B7%E7%A8%B3%E5%AE%9A4R_Tomoyo_1.0.0.zip",
-      "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E5%BF%83%E9%9B%B7%E7%A9%97%C2%B7%E7%A8%B3%E5%AE%9A4R_Tomoyo_1.0.0.zip",
+      "filename": "心雷穗·稳定4R_Tomoyo_1.0.1.zip",
+      "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E5%BF%83%E9%9B%B7%E7%A9%97%C2%B7%E7%A8%B3%E5%AE%9A4R_Tomoyo_1.0.1.zip",
+      "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E5%BF%83%E9%9B%B7%E7%A9%97%C2%B7%E7%A8%B3%E5%AE%9A4R_Tomoyo_1.0.1.zip",
       "name": "心雷穗·稳定4R",
-      "description": "120 秒矩阵｜穗穗起手，首轮穿插雷主，目标 4 次万阙垂天落伤。\n1 心（电磁）/ 2 漂泊者（导电）/ 3 穗穗。开场先切 3。穗穗→雷主→穗穗→雷主变奏→心变奏→穗穗。确认协奏和头像后再交接，换波时等新血条。\n适用 CocoWW 椰果版 4.0.16 / 4.0.17，16:9、默认键位和界面缩放。开自动战斗、共鸣解放、按 F 开始战斗（等待 0.30 秒）；队伍站稳后手动按一次 F。不要同时运行自动矩阵或其他战斗脚本。\n原型一局 9847 分，末击时倒计时 90.76 / 59.49 / 32.29 / 2.69 秒。第二轮换怪超出 14 秒参考窗约 0.76 秒。针对凶鹭的额外闪避在投稿版增加标题复核，非通用自动闪避。\n「稳定」指优先保变奏和关键招式，不保证每局 4R、满增益或固定分数。投稿版内置倒计时模板，使用椰果版原生 F 入口，不含重开工具；普通版仅离线验证。配装是实测参考，并非最低要求。\n基于楽山「心雷穗」1.1.0（原轴参考长风ei）；首轮穗穗穿插雷主参考 jellyjujube012 的双亭思路。",
+      "description": "穗穗起手，首轮穿插雷主，目标4次万阙垂天。\n雷主千古洑流，穗穗奇幻变奏。优先保变奏和转火衔接。\n矩阵R1实测012000，原型9847分。",
       "author": "Tomoyo",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "team": "Hsin, Rover, Suisui",
       "members": [
         "Hsin",
         "Rover",
         "Suisui"
       ],
-      "size": 51585,
-      "sizeFormatted": "50.38 KB",
-      "timestamp": 1798794507,
-      "modifiedAt": "2027-01-01T09:08:27.000Z",
-      "style": "advanced",
+      "size": 49107,
+      "sizeFormatted": "47.96 KB",
+      "timestamp": 1798895356,
+      "modifiedAt": "2027-01-02T13:09:16.000Z",
+      "style": "wheelchair",
       "details": {
         "version": 1,
-        "style": "advanced",
+        "style": "wheelchair",
         "scenes": [
-          "matrix"
+          "matrix",
+          "tower"
         ],
         "any_slot": false,
         "members": [
@@ -115,10 +116,10 @@
             "weapon": "other",
             "weapon_name": "奇幻变奏",
             "refine": 1,
-            "er": 260
+            "er": 264
           }
         ],
-        "notes": "120 秒矩阵｜穗穗起手，首轮穿插雷主，目标 4 次万阙垂天落伤。\n1 心（电磁）/ 2 漂泊者（导电）/ 3 穗穗。开场先切 3。穗穗→雷主→穗穗→雷主变奏→心变奏→穗穗。确认协奏和头像后再交接，换波时等新血条。\n适用 CocoWW 椰果版 4.0.16 / 4.0.17，16:9、默认键位和界面缩放。开自动战斗、共鸣解放、按 F 开始战斗（等待 0.30 秒）；队伍站稳后手动按一次 F。不要同时运行自动矩阵或其他战斗脚本。\n原型一局 9847 分，末击时倒计时 90.76 / 59.49 / 32.29 / 2.69 秒。第二轮换怪超出 14 秒参考窗约 0.76 秒。针对凶鹭的额外闪避在投稿版增加标题复核，非通用自动闪避。\n「稳定」指优先保变奏和关键招式，不保证每局 4R、满增益或固定分数。投稿版内置倒计时模板，使用椰果版原生 F 入口，不含重开工具；普通版仅离线验证。配装是实测参考，并非最低要求。\n基于楽山「心雷穗」1.1.0（原轴参考长风ei）；首轮穗穗穿插雷主参考 jellyjujube012 的双亭思路。"
+        "notes": "穗穗起手，首轮穿插雷主，目标4次万阙垂天。\n雷主千古洑流，穗穗奇幻变奏。优先保变奏和转火衔接。\n矩阵R1实测012000，原型9847分。"
       }
     }
   ]
