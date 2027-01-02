@@ -3,7 +3,7 @@
   "pageUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main",
   "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams.json",
   "totalTeams": 60,
-  "totalCodes": 92,
+  "totalCodes": 93,
   "teams": [
     {
       "team": "Baizhi, Phrolova, Verina",
@@ -4084,9 +4084,64 @@
         "Rebecca",
         "Verina"
       ],
-      "totalCodes": 1,
+      "totalCodes": 2,
       "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Lucy_Rebecca_Verina.json",
       "codes": [
+        {
+          "filename": "Lucy_Rebecca_Verina_desuhouro_2.0.0-v48.zip",
+          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Lucy_Rebecca_Verina_desuhouro_2.0.0-v48.zip",
+          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Lucy_Rebecca_Verina_desuhouro_2.0.0-v48.zip",
+          "name": "Lucy_Rebecca_Verina",
+          "description": "露丽维首轮满 Buff 5R 互延轴\n場景：矩陣\n定位：椰果\n樣本：00蕾貝卡 61露西 50維里奈\n位置：1號位蕾貝卡 2號位露西 3號位維里奈\n共效：蕾貝卡148 露西130 維里奈255\n武器：蕾貝卡 停駐之煙 1精 / 維里奈 奇幻變奏 3精\n1号位：丽贝卡 2号位：露西 3号位：维里奈（首发角色：丽贝卡）\n配置：6链露西 / 0链丽贝卡 / 5链维里奈（奇幻变奏+无归的谬误）\n露西。R 后拉线1+E1+拉线2+金E2 吃满 2 链 450% 重击倍率，丽贝卡变奏重击接 QR 机枪秒切维里奈满协奏变奏露西",
+          "author": "desuhouro",
+          "version": "2.0.0-v48",
+          "team": "Lucy, Rebecca, Verina",
+          "members": [
+            "Lucy",
+            "Rebecca",
+            "Verina"
+          ],
+          "size": 58020,
+          "sizeFormatted": "56.66 KB",
+          "timestamp": 1798895374,
+          "modifiedAt": "2027-01-02T13:09:34.000Z",
+          "style": "coco",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix"
+            ],
+            "style": "coco",
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Rebecca",
+                "chain": 0,
+                "weapon": "other",
+                "weapon_name": "停駐之煙",
+                "refine": 1,
+                "er": 148
+              },
+              {
+                "char": "Lucy",
+                "chain": 6,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 130
+              },
+              {
+                "char": "Verina",
+                "chain": 5,
+                "weapon": "other",
+                "weapon_name": "奇幻變奏",
+                "refine": 3,
+                "er": 255
+              }
+            ],
+            "notes": "露丽维首轮满 Buff 5R 互延轴\n1号位：丽贝卡 2号位：露西 3号位：维里奈（首发角色：丽贝卡）\n配置：6链露西 / 0链丽贝卡 / 5链维里奈（奇幻变奏+无归的谬误）\n露西。R 后拉线1+E1+拉线2+金E2 吃满 2 链 450% 重击倍率，丽贝卡变奏重击接 QR 机枪秒切维里奈满协奏变奏露西"
+          }
+        },
         {
           "filename": "Lucy_Rebecca_Verina_楽山_1.0.0.zip",
           "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Lucy_Rebecca_Verina_%E6%A5%BD%E5%B1%B1_1.0.0.zip",
